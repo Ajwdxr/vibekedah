@@ -40,7 +40,7 @@
         : (active.row?.time || active.start.toLocaleString());
 
     return {
-        title: active.row?.title || 'VibeSelangor Program',
+        title: active.row?.title || 'VibeKedah Program',
         windowText,
         row: active.row
     };

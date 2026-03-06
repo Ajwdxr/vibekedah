@@ -145,7 +145,7 @@ export default function ForumPage({ session, currentUser, isMobileView, setPubli
     const isAiMalaysiaTopic = (text) => {
         const normalized = (text || '').toLowerCase();
         const aiWords = ['ai', 'agent', 'llm', 'model', 'machine learning', 'prompt', 'automation', 'genai'];
-        const malaysiaWords = ['malaysia', 'malaysian', 'kuala lumpur', 'selangor', 'johor', 'penang', 'sabah', 'sarawak', 'asean'];
+        const malaysiaWords = ['malaysia', 'malaysian', 'kuala lumpur', 'kedah', 'johor', 'penang', 'sabah', 'sarawak', 'asean'];
         return aiWords.some((word) => normalized.includes(word)) && malaysiaWords.some((word) => normalized.includes(word));
     };
 
@@ -467,7 +467,7 @@ export default function ForumPage({ session, currentUser, isMobileView, setPubli
                     <button onClick={() => setMobileTab('forum')} style={{ border: '2px solid black', borderRadius: 999, background: mobileTab === 'forum' ? '#f5d000' : '#fff', color: '#111', padding: '8px 14px', fontSize: 12, fontWeight: 800, cursor: 'pointer' }}>
                         FORUM
                     </button>
-                    <button onClick={() => setMobileTab('ketam')} style={{ border: '2px solid black', borderRadius: 999, background: mobileTab === 'ketam' ? '#CE1126' : '#fff', color: mobileTab === 'ketam' ? '#fff' : '#111', padding: '8px 14px', fontSize: 12, fontWeight: 800, cursor: 'pointer' }}>
+                    <button onClick={() => setMobileTab('ketam')} style={{ border: '2px solid black', borderRadius: 999, background: mobileTab === 'ketam' ? '#D7111B' : '#fff', color: mobileTab === 'ketam' ? '#fff' : '#111', padding: '8px 14px', fontSize: 12, fontWeight: 800, cursor: 'pointer' }}>
                         KETAM BOARD
                     </button>
                 </div>

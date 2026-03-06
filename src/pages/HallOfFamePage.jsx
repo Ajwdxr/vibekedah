@@ -252,7 +252,7 @@ export default function HallOfFamePage({ isMobileView, setPublicPage }) {
                                         {profile.full_name || cert.builder_name || 'Builder'}
                                     </h3>
                                     <div style={{ fontSize: 12, color: '#475569' }}>
-                                        {profile.district || cert.district || 'Selangor'} - {cert.program_title || 'Program'}
+                                        {profile.district || cert.district || 'Kedah'} - {cert.program_title || 'Program'}
                                     </div>
                                 </div>
                                 <div style={{ borderRadius: 10, border: '1px solid rgba(15,23,42,0.14)', background: 'rgba(255,255,255,0.7)', padding: '8px 10px' }}>

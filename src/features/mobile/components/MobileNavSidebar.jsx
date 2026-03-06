@@ -86,7 +86,7 @@ export default function MobileNavSidebar({
                         <div style={{
                             width: '28px',
                             height: '28px',
-                            background: holidayConfig?.color || 'var(--selangor-red)',
+                            background: holidayConfig?.color || 'var(--kedah-red)',
                             borderRadius: '6px',
                             border: '2px solid white',
                             display: 'flex',
@@ -97,7 +97,7 @@ export default function MobileNavSidebar({
                             <Zap size={16} fill="yellow" color="black" strokeWidth={2.5} />
                         </div>
                         <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-                            <span style={{ fontWeight: '900', fontSize: '14px', lineHeight: 1 }}>VibeSelangor</span>
+                            <span style={{ fontWeight: '900', fontSize: '14px', lineHeight: 1 }}>VibeKedah</span>
                             {holidayConfig && (
                                 <span style={{ fontSize: '7px', color: 'rgba(255,255,255,0.8)', fontWeight: '900', textTransform: 'uppercase', marginTop: '1px' }}>
                                     {holidayConfig.label}
@@ -132,14 +132,14 @@ export default function MobileNavSidebar({
                                     fontWeight: '800',
                                     fontSize: '12px',
                                     textDecoration: 'none',
-                                    color: isActive ? 'var(--selangor-red)' : 'black',
+                                    color: isActive ? 'var(--kedah-red)' : 'black',
                                     background: isActive ? '#fff5f5' : 'transparent',
-                                    borderLeft: isActive ? '2px solid var(--selangor-red)' : '2px solid transparent',
+                                    borderLeft: isActive ? '2px solid var(--kedah-red)' : '2px solid transparent',
                                     transition: 'all 0.1s',
                                 }}
                             >
                                 {item.label}
-                                {isActive && <span style={{ marginLeft: 'auto', width: '4px', height: '4px', borderRadius: '50%', background: 'var(--selangor-red)' }} />}
+                                {isActive && <span style={{ marginLeft: 'auto', width: '4px', height: '4px', borderRadius: '50%', background: 'var(--kedah-red)' }} />}
                             </a>
                         );
                     })}
@@ -190,12 +190,12 @@ export default function MobileNavSidebar({
                             gap: '6px',
                             padding: '4px 8px',
                             background: showChatbot ? '#f0fff4' : '#fff5f5',
-                            border: `1.5px solid ${showChatbot ? '#22c55e' : 'var(--selangor-red)'}`,
+                            border: `1.5px solid ${showChatbot ? '#22c55e' : 'var(--kedah-red)'}`,
                             borderRadius: '5px',
                             cursor: 'pointer',
                             fontWeight: '800',
                             fontSize: '10px',
-                            color: showChatbot ? '#16a34a' : 'var(--selangor-red)',
+                            color: showChatbot ? '#16a34a' : 'var(--kedah-red)',
                             transition: 'all 0.1s',
                         }}
                     >
@@ -274,7 +274,7 @@ export default function MobileNavSidebar({
                 {/* Footer */}
                 <div style={{ padding: '6px 12px 10px', borderTop: 'none', flexShrink: 0 }}>
                     <div style={{ fontWeight: '900', fontSize: '10px', textAlign: 'center', marginBottom: '4px' }}>
-                        Built by <span style={{ color: 'var(--selangor-red)' }}>_zarulijam</span>
+                        Built by <span style={{ color: 'var(--kedah-red)' }}>_zarulijam</span>
                     </div>
                     <a
                         href="https://www.threads.net/@_zarulijam"
@@ -298,7 +298,7 @@ export default function MobileNavSidebar({
                     </a>
                     
                     <div style={{ fontSize: '9px', fontWeight: '700', opacity: 0.5, textAlign: 'center' }}>
-                        VibeSelangor © 2026
+                        VibeKedah © 2026
                     </div>
                     {!isMobileView && (
                         <div style={{ fontSize: '9px', fontWeight: '800', opacity: 0.45, textAlign: 'center', marginTop: '3px' }}>

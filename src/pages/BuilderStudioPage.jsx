@@ -106,14 +106,14 @@ export default function BuilderStudioPage({ session }) {
     );
     if (!gameState) return (
         <div style={{ padding: '40px 20px', textAlign: 'center', maxWidth: '480px', margin: '0 auto' }}>
-            <AlertCircle size={48} color="#CE1126" style={{ margin: '0 auto 16px', display: 'block' }} />
+            <AlertCircle size={48} color="#D7111B" style={{ margin: '0 auto 16px', display: 'block' }} />
             <h3 style={{ fontWeight: 900, marginBottom: '8px', fontSize: '20px' }}>Could not load Builder Studio</h3>
             <p style={{ color: '#666', fontSize: '14px', marginBottom: '20px', lineHeight: 1.6 }}>
                 The <code style={{ background: '#f3f4f6', padding: '2px 6px', borderRadius: '4px', fontFamily: 'monospace' }}>builder_game</code> table may be missing or you don't have access yet.
             </p>
             <div style={{ background: '#f9f9f9', border: '2px solid #e5e7eb', borderRadius: '10px', padding: '16px', marginBottom: '20px', textAlign: 'left' }}>
                 <div style={{ fontSize: '12px', fontWeight: '800', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Fix: Run this in Supabase SQL Editor</div>
-                <code style={{ fontSize: '11px', fontFamily: 'monospace', color: '#CE1126', display: 'block', lineHeight: 1.8 }}>
+                <code style={{ fontSize: '11px', fontFamily: 'monospace', color: '#D7111B', display: 'block', lineHeight: 1.8 }}>
                     create table if not exists builder_game (<br />
                     &nbsp;&nbsp;id uuid default gen_random_uuid() primary key,<br />
                     &nbsp;&nbsp;user_id uuid references auth.users(id) unique,<br />
@@ -165,7 +165,7 @@ export default function BuilderStudioPage({ session }) {
             <header style={{ marginBottom: '32px', textAlign: 'center' }}>
                 <div style={{ marginBottom: '20px' }}>
                     <h2 style={{ fontSize: '32px', fontWeight: '900', marginBottom: '4px' }}>Builder Arcade</h2>
-                    <div style={{ fontSize: '14px', fontWeight: 800, color: '#CE1126', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+                    <div style={{ fontSize: '14px', fontWeight: 800, color: '#D7111B', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                         Lv.{currentLevel} â€” {levelInfo.label}
                     </div>
                 </div>
@@ -187,7 +187,7 @@ export default function BuilderStudioPage({ session }) {
                     <div style={{
                         height: '100%',
                         width: `${xpProgress}%`,
-                        background: 'linear-gradient(90deg, #CE1126, #ff3a5c)',
+                        background: 'linear-gradient(90deg, #D7111B, #ff3a5c)',
                         transition: 'width 0.5s ease'
                     }} />
                 </div>

@@ -137,11 +137,11 @@
 }
 
 .mobile-bottom-nav-item.active {
-    color: var(--selangor-red);
+    color: var(--kedah-red);
 }
 
 .mobile-bottom-nav-item.active::before {
-    background: var(--selangor-red);
+    background: var(--kedah-red);
 }
 
 .mobile-bottom-nav-item:active {

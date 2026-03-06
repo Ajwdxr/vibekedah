@@ -103,7 +103,7 @@ function MobileShowcaseFeed({ submissions, profiles, session, setSelectedDetailP
                     id: submission.id || `${profile.id}-${index}`,
                     userId: profile.id,
                     name: profile.full_name || 'Builder',
-                    district: profile.district || 'Selangor',
+                    district: profile.district || 'Kedah',
                     title: pick(submission.project_name, submission.idea_title, profile.idea_title, 'Untitled Project'),
                     oneLiner: pick(
                         submission.one_liner,
@@ -129,7 +129,7 @@ function MobileShowcaseFeed({ submissions, profiles, session, setSelectedDetailP
                     id: `day0-${profile.id}`,
                     userId: profile.id,
                     name: profile.full_name || 'Builder',
-                    district: profile.district || 'Selangor',
+                    district: profile.district || 'Kedah',
                     title: pick(profile.idea_title, 'Kickoff idea'),
                     oneLiner: pick(profile.problem_statement, profile.idea_summary, 'Builder kickoff update.'),
                     link: null,
@@ -151,7 +151,7 @@ function MobileShowcaseFeed({ submissions, profiles, session, setSelectedDetailP
                 id: `builder-${profile.id}`,
                 userId: profile.id,
                 name: profile.full_name || 'Builder',
-                district: profile.district || 'Selangor',
+                district: profile.district || 'Kedah',
                 title: pick(latest?.project_name, latest?.idea_title, profile.idea_title, 'Untitled Project'),
                 oneLiner: pick(
                     latest?.one_liner,
@@ -205,7 +205,7 @@ function MobileShowcaseFeed({ submissions, profiles, session, setSelectedDetailP
             : 0;
 
         const districtCounts = progressItems.reduce((acc, item) => {
-            const key = item.district || 'Selangor';
+            const key = item.district || 'Kedah';
             acc[key] = (acc[key] || 0) + 1;
             return acc;
         }, {});
@@ -638,7 +638,7 @@ function MobileShowcaseFeed({ submissions, profiles, session, setSelectedDetailP
                                                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
                                                     <div style={{ fontSize: 13, fontWeight: 600, color: '#0f172a' }}>{item.name}</div>
                                                     {certificateByBuilderId.has(item.userId) && (
-                                                        <span style={{ fontSize: 9, fontWeight: 700, color: '#fff', background: '#CE1126', borderRadius: 999, padding: '2px 6px' }}>Certified</span>
+                                                        <span style={{ fontSize: 9, fontWeight: 700, color: '#fff', background: '#D7111B', borderRadius: 999, padding: '2px 6px' }}>Certified</span>
                                                     )}
                                                 </div>
                                                 <div style={{ fontSize: 10, color: '#64748b', display: 'inline-flex', alignItems: 'center', gap: 4 }}>

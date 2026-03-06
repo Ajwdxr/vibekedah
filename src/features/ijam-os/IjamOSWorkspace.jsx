@@ -3616,7 +3616,7 @@ YOU DID IT. APP DEPLOYED!`);
                         <div style={{ width: '200px', height: '200px', borderRadius: '50%', background: `radial-gradient(circle, rgba(200,16,46,${isHolding ? 0.7 : 0.5}) 0%, rgba(200,16,46,0.2) 50%, rgba(200,16,46,0) 72%)`, display: 'grid', placeItems: 'center', animation: 'lock-float 3.6s ease-in-out infinite', transition: 'background 0.2s' }}>
                             {/* Bot icon + progress ring wrapper */}
                             <div style={{ position: 'relative', width: 148, height: 148 }}>
-                                {/* IJAM_BOT face icon â€” Selangor colorway */}
+                                {/* IJAM_BOT face icon â€” Kedah colorway */}
                                 <svg viewBox="0 0 120 120" width="148" height="148" style={{ filter: `drop-shadow(0 0 ${isHolding ? 28 : 18}px rgba(200,16,46,0.6)) drop-shadow(0 0 8px rgba(245,208,0,0.3))`, animation: isHolding ? 'lock-pulse-active 0.6s ease-in-out infinite' : 'lock-pulse 3.6s ease-in-out infinite', transition: 'filter 0.2s' }}>
                                     {/* Red rounded-square body */}
                                     <rect width="120" height="120" rx="24" fill="#C8102E" />
@@ -3652,7 +3652,7 @@ YOU DID IT. APP DEPLOYED!`);
                         IJAM_OS v3.0
                     </div>
                     <div style={{ fontSize: 'clamp(14px, 2.8vw, 18px)', color: 'rgba(248,250,252,0.55)', marginBottom: '32px', letterSpacing: '0.01em' }}>
-                        Selangor Builder Sprint 2026
+                        Kedah Builder Sprint 2026
                     </div>
 
                     {/* Hint */}
@@ -4296,7 +4296,7 @@ YOU DID IT. APP DEPLOYED!`);
                             <div>
                                 <div style={{ fontSize: '12px', color: '#f5d000', fontWeight: 900, letterSpacing: '0.1em', marginBottom: '4px' }}>VERIFIED_BUILDER</div>
                                 <div style={{ fontSize: '24px', fontWeight: 900, color: '#fff' }}>{currentUser?.name || 'Anonymous Builder'}</div>
-                                <div style={{ fontSize: '13px', color: '#94a3b8', fontWeight: 800 }}>DARI {currentUser?.district || 'Selangor'} // {userRank}</div>
+                                <div style={{ fontSize: '13px', color: '#94a3b8', fontWeight: 800 }}>DARI {currentUser?.district || 'Kedah'} // {userRank}</div>
                             </div>
                         </div>
 
@@ -5016,7 +5016,7 @@ YOU DID IT. APP DEPLOYED!`);
                     {/* Right: weather + clock */}
                     <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
                         <div style={{ fontSize: '10px', color: 'rgba(255,255,255,0.35)', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                            {isWeatherLoading ? 'â—â—â—' : weather ? `${weather.temperature}Â°C Â· ${weather.description}` : 'SELANGOR'}
+                            {isWeatherLoading ? 'â—â—â—' : weather ? `${weather.temperature}Â°C Â· ${weather.description}` : 'KEDAH'}
                         </div>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                             <div style={{ fontFamily: 'monospace', fontSize: '11px', fontWeight: 900, color: 'rgba(255,255,255,0.85)', letterSpacing: '0.08em' }}>

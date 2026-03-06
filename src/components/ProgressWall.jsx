@@ -6,7 +6,7 @@ import ThreadsIcon from './ThreadsIcon';
 
 // Fallback placeholder when screenshot fails
 const ProjectPlaceholder = ({ name, url }) => {
-    const colors = ['#CE1126', '#1a1a2e', '#16213e', '#0f3460', '#533483'];
+    const colors = ['#D7111B', '#1a1a2e', '#16213e', '#0f3460', '#533483'];
     const color = colors[Math.abs((name || '').charCodeAt(0) || 0) % colors.length];
     const initials = (name || 'P').split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase();
     return (
@@ -76,7 +76,7 @@ const ProjectCard = ({ s, profile, userSubmissionCount }) => {
                 {/* Day badge */}
                 <div style={{
                     position: 'absolute', top: '8px', left: '8px', zIndex: 3,
-                    background: 'var(--selangor-red)', color: 'white',
+                    background: 'var(--kedah-red)', color: 'white',
                     fontSize: '9px', fontWeight: '900', padding: '3px 8px',
                     borderRadius: '6px', border: '1.5px solid black',
                     textTransform: 'uppercase', letterSpacing: '0.05em',
@@ -92,7 +92,7 @@ const ProjectCard = ({ s, profile, userSubmissionCount }) => {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                     <div style={{
                         width: '30px', height: '30px', flexShrink: 0,
-                        background: 'var(--selangor-red)', color: 'white',
+                        background: 'var(--kedah-red)', color: 'white',
                         borderRadius: '8px', border: '1.5px solid black',
                         display: 'flex', alignItems: 'center', justifyContent: 'center',
                         fontWeight: '900', fontSize: '13px'
@@ -149,7 +149,7 @@ const ProjectCard = ({ s, profile, userSubmissionCount }) => {
                     <a href={s.submission_url || s.project_url} target="_blank" rel="noreferrer"
                         style={{
                             marginTop: 'auto', display: 'inline-flex', alignItems: 'center', gap: '5px',
-                            fontSize: '11px', fontWeight: '800', color: 'var(--selangor-red)',
+                            fontSize: '11px', fontWeight: '800', color: 'var(--kedah-red)',
                             textDecoration: 'none', paddingTop: '4px'
                         }}
                         onClick={e => e.stopPropagation()}
@@ -241,7 +241,7 @@ const ProgressWall = ({ submissions, profiles, session }) => {
                     <div className="pill pill-red" style={{ marginBottom: '12px' }}>LIVE UPDATES</div>
                     <h2 style={{ fontSize: 'clamp(32px, 5vw, 42px)' }}>Progress Wall</h2>
                     <p className="text-sub" style={{ maxWidth: '500px', margin: '8px auto 0' }}>
-                        Real-time shipping dari komuniti builder Selangor.
+                        Real-time shipping dari komuniti builder Kedah.
                     </p>
                 </div>
             </div>

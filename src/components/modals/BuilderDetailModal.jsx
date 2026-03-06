@@ -54,7 +54,7 @@ export default function BuilderDetailModal({
                 </button>
 
                 <div style={{ display: 'flex', gap: '16px', marginBottom: '28px', alignItems: 'center' }}>
-                    <div style={{ width: '80px', height: '80px', borderRadius: '16px', border: '3px solid black', background: 'var(--selangor-red)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '36px', fontWeight: '900', boxShadow: '4px 4px 0px black' }}>
+                    <div style={{ width: '80px', height: '80px', borderRadius: '16px', border: '3px solid black', background: 'var(--kedah-red)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '36px', fontWeight: '900', boxShadow: '4px 4px 0px black' }}>
                         {builder.full_name[0]}
                     </div>
                     <div>
@@ -78,7 +78,7 @@ export default function BuilderDetailModal({
                                     href={formatThreadsProfileUrl(builder.threads_handle)}
                                     target="_blank"
                                     rel="noreferrer"
-                                    style={{ display: 'flex', alignItems: 'center', gap: '6px', textDecoration: 'none', color: 'black', fontSize: '13px', fontWeight: '900', marginLeft: '4px', borderBottom: '2px solid var(--selangor-red)' }}
+                                    style={{ display: 'flex', alignItems: 'center', gap: '6px', textDecoration: 'none', color: 'black', fontSize: '13px', fontWeight: '900', marginLeft: '4px', borderBottom: '2px solid var(--kedah-red)' }}
                                 >
                                     <ThreadsIcon size={16} /> @{builder.threads_handle.replace(/^@/, '')}
                                 </a>
@@ -93,7 +93,7 @@ export default function BuilderDetailModal({
                             <div style={{ marginBottom: '32px' }}>
                                 <h4 style={{ fontSize: '12px', fontWeight: '900', textTransform: 'uppercase', letterSpacing: '0.1em', color: '#666', borderBottom: '2px solid #eee', paddingBottom: '8px', marginBottom: '16px' }}>Idea & Vision</h4>
                                 <div style={{ fontWeight: '900', fontSize: '24px', marginBottom: '16px', lineHeight: 1.1, letterSpacing: '-0.5px' }}>{builder.idea_title || 'Untitled Innovation'}</div>
-                                <div style={{ background: '#fcfcfc', borderLeft: '4px solid var(--selangor-red)', padding: '16px 20px', borderRadius: '4px', border: '1px solid #eee' }}>
+                                <div style={{ background: '#fcfcfc', borderLeft: '4px solid var(--kedah-red)', padding: '16px 20px', borderRadius: '4px', border: '1px solid #eee' }}>
                                     <p style={{ fontSize: '15px', lineHeight: '1.6', color: '#333', fontWeight: '500' }}>
                                         {builder.problem_statement || 'No problem statement defined yet.'}
                                     </p>
@@ -211,7 +211,7 @@ export default function BuilderDetailModal({
                                                 <div style={{ position: 'absolute', left: '-11px', top: '16px', width: '10px', height: '10px', background: 'white', border: '2px solid black', borderRadius: '50%', transform: 'translateX(-50%)' }}></div>
 
                                                 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px' }}>
-                                                    <span style={{ fontWeight: '900', fontSize: '10px', color: 'var(--selangor-red)', textTransform: 'uppercase' }}>
+                                                    <span style={{ fontWeight: '900', fontSize: '10px', color: 'var(--kedah-red)', textTransform: 'uppercase' }}>
                                                         {SPRINT_MODULE_STEPS[submissions.filter(x => x.user_id === builder.id).length - 1 - i]?.split(':')[1]?.trim() || 'Ship Log'}
                                                     </span>
                                                     <span style={{ fontSize: '10px', opacity: 0.5 }}>{new Date(s.created_at).toLocaleDateString()}</span>

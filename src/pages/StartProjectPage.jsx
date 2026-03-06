@@ -17,7 +17,7 @@ const BLUEPRINT_STEPS = [
         id: 'ideate',
         title: '1. Ideate',
         icon: Brain,
-        desc: 'Focus on one small problem in Selangor. Solve it for yourself first.',
+        desc: 'Focus on one small problem in Kedah. Solve it for yourself first.',
         color: '#be123c'
     },
     {
@@ -66,7 +66,7 @@ export default function StartProjectPage({
         const payload = {
             project_name: form.project_name.trim(),
             submission_url: form.submission_url.trim(),
-            one_liner: form.one_liner.trim() || 'Excited to start my Selangor Builder journey!',
+            one_liner: form.one_liner.trim() || 'Excited to start my Kedah Builder journey!',
             district: currentUser?.district || 'Unknown',
             builder_name: currentUser?.name || currentUser?.full_name || 'Builder'
         };
@@ -97,7 +97,7 @@ export default function StartProjectPage({
                 {/* Section 1: The Blueprint */}
                 <section>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
-                        <div style={{ width: 28, height: 28, borderRadius: 8, background: 'var(--selangor-red)', display: 'grid', placeItems: 'center', color: '#fff' }}>
+                        <div style={{ width: 28, height: 28, borderRadius: 8, background: 'var(--kedah-red)', display: 'grid', placeItems: 'center', color: '#fff' }}>
                             <Rocket size={16} />
                         </div>
                         <h2 style={{ fontSize: 18, fontWeight: 900, margin: 0 }}>The 4-Step Blueprint</h2>
@@ -176,7 +176,7 @@ export default function StartProjectPage({
                                 type="text"
                                 value={form.project_name}
                                 onChange={(e) => setForm({ ...form, project_name: e.target.value })}
-                                placeholder="e.g. Selangor Vibe App"
+                                placeholder="e.g. Kedah Vibe App"
                                 required
                                 style={{
                                     width: '100%',
@@ -264,7 +264,7 @@ export default function StartProjectPage({
                 </section>
 
                 <div style={{ textAlign: 'center', opacity: 0.5, fontSize: 10, fontWeight: 800 }}>
-                    VIBESELANGOR BUILDER SPRINT 2026
+                    VIBEKEDAH BUILDER SPRINT 2026
                 </div>
             </div>
         </MobileFeatureShell>

@@ -35,11 +35,11 @@ const TOOLS = [
 const REQUIREMENTS = [
     { text: 'Come with one clear app idea and target user.' },
     { text: 'Have a laptop/computer and stable internet.' },
-    { text: 'Join KrackedDevs Discord and mention Selangor sprint.', link: { label: 'Join Discord', url: 'https://discord.gg/3TZeZUjc' } },
+    { text: 'Join KrackedDevs Discord and mention Kedah sprint.', link: { label: 'Join Discord', url: 'https://discord.gg/3TZeZUjc' } },
     { text: 'Create GitHub account.', link: { label: 'Sign up', url: 'https://github.com/signup' } },
     { text: 'Create Vercel account.', link: { label: 'Sign up', url: 'https://vercel.com/signup' } },
     { text: 'Install Antigravity.', link: { label: 'Get started', url: 'https://antigravity.dev/' } },
-    { text: 'Currently based in Selangor.' }
+    { text: 'Currently based in Kedah.' }
 ];
 
 const SPRINT_DAYS = [
@@ -181,7 +181,7 @@ function MobileHowWidget({
                     }}
                 >
                     <div>
-                        <div style={{ fontSize: 10, fontWeight: 500, color: '#475569', letterSpacing: 0.2 }}>SELANGOR BUILDER SPRINT 2026</div>
+                        <div style={{ fontSize: 10, fontWeight: 500, color: '#475569', letterSpacing: 0.2 }}>KEDAH BUILDER SPRINT 2026</div>
                         <h2 style={{ margin: '4px 0 2px', fontSize: 18, lineHeight: 1.15, fontWeight: 500, color: '#0f172a' }}>
                             Build real apps in 7 days.
                         </h2>
@@ -542,7 +542,7 @@ export default function ProgramDetailsPage({ classes, handleJoinClick, setPublic
                     <div className="pill pill-red" style={{ marginBottom: 12, display: 'inline-flex' }}>
                         <Zap size={12} /> PROGRAM DETAILS
                     </div>
-                    <h1 style={{ fontSize: 'clamp(30px, 5vw, 46px)', lineHeight: 1.1, marginBottom: 10 }}>Selangor Builder Sprint 2026</h1>
+                    <h1 style={{ fontSize: 'clamp(30px, 5vw, 46px)', lineHeight: 1.1, marginBottom: 10 }}>Kedah Builder Sprint 2026</h1>
                     <p style={{ maxWidth: 760, fontSize: 16, opacity: 0.78, lineHeight: 1.6, marginBottom: 16 }}>
                         A 7-day beginner-friendly sprint to move from idea to deployed app using modern AI tools.
                     </p>

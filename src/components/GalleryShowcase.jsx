@@ -95,7 +95,7 @@ const GalleryShowcase = ({
                 <div style={{ marginBottom: '24px', textAlign: 'center' }}>
                     <div className="pill pill-red" style={{ marginBottom: '10px' }}>THE SHOWCASE</div>
                     <h2 style={{ fontSize: 'clamp(32px, 7vw, 52px)', letterSpacing: '-2px' }}>Meet the Builders</h2>
-                    <p className="text-sub" style={{ maxWidth: '600px', margin: '4px auto 0' }}>Discover the innovative apps and startups being built right here in Selangor.</p>
+                    <p className="text-sub" style={{ maxWidth: '600px', margin: '4px auto 0' }}>Discover the innovative apps and startups being built right here in Kedah.</p>
                 </div>
             </div>
 
@@ -175,7 +175,7 @@ const GalleryShowcase = ({
                                     >
                                         <div style={{ flexGrow: 1 }}>
                                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '12px' }}>
-                                                <div style={{ width: '32px', height: '32px', background: 'var(--selangor-red)', color: 'white', borderRadius: '8px', border: '2px solid black', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '950', fontSize: '14px' }}>
+                                                <div style={{ width: '32px', height: '32px', background: 'var(--kedah-red)', color: 'white', borderRadius: '8px', border: '2px solid black', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '950', fontSize: '14px' }}>
                                                     {p.full_name?.[0]}
                                                 </div>
                                                 <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
@@ -232,7 +232,7 @@ const GalleryShowcase = ({
                                                                 flex: 1,
                                                                 height: '5px',
                                                                 borderRadius: '99px',
-                                                                background: done ? (isLast ? '#FFD700' : 'var(--selangor-red)') : '#e5e7eb',
+                                                                background: done ? (isLast ? '#FFD700' : 'var(--kedah-red)') : '#e5e7eb',
                                                                 transition: 'background 0.3s',
                                                                 border: done ? '1px solid rgba(0,0,0,0.15)' : '1px solid #e5e7eb',
                                                             }}
@@ -258,7 +258,7 @@ const GalleryShowcase = ({
                                                 <div style={{ fontSize: '12px', fontWeight: '900' }}>{p.full_name}</div>
                                                 <div style={{ fontSize: '10px', opacity: 0.6, display: 'flex', alignItems: 'center', gap: '3px' }}>
                                                     <MapPin size={10} />
-                                                    {p.district || 'Selangor'}
+                                                    {p.district || 'Kedah'}
                                                 </div>
                                             </div>
                                         </div>

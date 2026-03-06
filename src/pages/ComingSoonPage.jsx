@@ -8,7 +8,7 @@ const SHIPPED = [
     { icon: <MessageSquare size={20} />, label: 'Builders Forum', desc: 'Post, reply, earn XP', page: 'forum' },
     { icon: <Trophy size={20} />, label: 'Leaderboard', desc: 'Top builders by XP & vibes', page: 'leaderboard' },
     { icon: <Smartphone size={20} />, label: 'PWA Support', desc: 'Install on Android & iOS', page: 'how-it-works' },
-    { icon: <Globe size={20} />, label: 'Selangor Map', desc: 'Live district builder tracker', page: 'home', sectionId: 'map' },
+    { icon: <Globe size={20} />, label: 'Kedah Map', desc: 'Live district builder tracker', page: 'home', sectionId: 'map' },
     { icon: <Image size={20} />, label: 'Showcase Gallery', desc: 'Browse all builder projects', page: 'showcase' },
     { icon: <Trophy size={20} />, label: 'Hall of Fame', desc: 'Curated graduate highlights by cohort', page: 'hall-of-fame' },
     { icon: <CheckCircle size={20} />, label: 'Certificate Manager', desc: 'Admin assign/revoke certificates from builder profile', page: 'dashboard' },
@@ -22,7 +22,7 @@ const ROADMAP = [
         status: 'planned',
         icon: <Brain size={20} />,
         title: 'AI Idea Generator',
-        detail: 'Generate grounded product ideas based on local Selangor problems, district context, and real builder needs using AI.',
+        detail: 'Generate grounded product ideas based on local Kedah problems, district context, and real builder needs using AI.',
         eta: 'Sprint 2'
     },
     {
@@ -106,7 +106,7 @@ export default function ComingSoonPage({ setPublicPage }) {
                         What's Coming Next
                     </h1>
                     <p style={{ maxWidth: '560px', margin: '0 auto', opacity: 0.7, fontSize: '16px', lineHeight: 1.6 }}>
-                        VibeSelangor is built in public. These are the latest shipped features and what is queued next.
+                        VibeKedah is built in public. These are the latest shipped features and what is queued next.
                     </p>
                 </div>
 
@@ -151,7 +151,7 @@ export default function ComingSoonPage({ setPublicPage }) {
                                 <div style={{ flex: 1 }}>
                                     <div style={{ fontWeight: '800', fontSize: '13px', lineHeight: 1.2 }}>{item.label}</div>
                                     <div style={{ fontSize: '11px', opacity: 0.6, marginTop: '2px' }}>{item.desc}</div>
-                                    <div style={{ marginTop: '8px', display: 'inline-flex', alignItems: 'center', gap: '5px', fontSize: '10px', fontWeight: '900', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--selangor-red)' }}>
+                                    <div style={{ marginTop: '8px', display: 'inline-flex', alignItems: 'center', gap: '5px', fontSize: '10px', fontWeight: '900', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--kedah-red)' }}>
                                         Open Page <ArrowRight size={12} />
                                     </div>
                                 </div>

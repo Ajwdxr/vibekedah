@@ -249,7 +249,7 @@ export default function BuilderVaultPage({
         const payload = {
             project_name: form.project_name.trim(),
             submission_url: form.submission_url.trim(),
-            one_liner: form.one_liner.trim() || 'Builder update from VibeSelangor.',
+            one_liner: form.one_liner.trim() || 'Builder update from VibeKedah.',
             district: currentUser?.district || 'Unknown',
             builder_name: currentUser?.name || currentUser?.full_name || 'Builder'
         };
@@ -422,7 +422,7 @@ export default function BuilderVaultPage({
         const payload = {
             project_name: showcaseForm.project_name.trim() || 'Untitled Project',
             submission_url: showcaseForm.submission_url.trim(),
-            one_liner: showcaseForm.one_liner.trim() || 'Builder update from VibeSelangor.',
+            one_liner: showcaseForm.one_liner.trim() || 'Builder update from VibeKedah.',
             status: showcaseForm.status === 'Published' ? 'Published' : 'Draft',
             updated_at: new Date().toISOString()
         };
@@ -740,7 +740,7 @@ export default function BuilderVaultPage({
                             {certificates.map((cert, idx) => (
                                 <div key={cert.id || `${cert.builder_id}-${idx}`} style={{ borderRadius: 10, border: '1px solid #e2e8f0', background: '#f8fafc', padding: '8px 9px' }}>
                                     <div style={{ fontSize: 12, fontWeight: 600, color: '#0f172a' }}>{cert.program_title || 'Program Certificate'}</div>
-                                    <div style={{ marginTop: 2, fontSize: 10, color: '#64748b' }}>{cert.app_name || 'Builder Project'} | {cert.district || 'Selangor'}</div>
+                                    <div style={{ marginTop: 2, fontSize: 10, color: '#64748b' }}>{cert.app_name || 'Builder Project'} | {cert.district || 'Kedah'}</div>
                                     <div style={{ marginTop: 2, fontSize: 10, color: '#64748b' }}>Issued: {cert.issued_at ? new Date(cert.issued_at).toLocaleString() : '-'}</div>
                                     {(cert.project_url || cert.certificate_url) && (
                                         <div style={{ marginTop: 4, display: 'flex', gap: 6, flexWrap: 'wrap' }}>

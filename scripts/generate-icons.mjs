@@ -16,8 +16,8 @@ const iconsDir = join(rootDir, 'public', 'icons');
 // Ensure icons directory exists
 mkdirSync(iconsDir, { recursive: true });
 
-// Read the actual VibeSelangor logo
-const logoPath = join(rootDir, 'public', 'selangor-parlimen.svg');
+// Read the actual VibeKedah logo
+const logoPath = join(rootDir, 'public', 'kedah-parlimen.svg');
 const svgSource = readFileSync(logoPath, 'utf8');
 
 const sizes = [
@@ -34,7 +34,7 @@ const sizes = [
   { size: 16, name: 'favicon-16.png' },
 ];
 
-console.log('🎨 Generating VibeSelangor PWA icons...\n');
+console.log('🎨 Generating VibeKedah PWA icons...\n');
 
 for (const { size, name } of sizes) {
   const outputPath = join(iconsDir, name);

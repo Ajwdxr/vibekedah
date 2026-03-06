@@ -1,4 +1,4 @@
-﻿// VibeSelangor Utility Functions
+﻿// VibeKedah Utility Functions
 // Extracted from App.jsx for better maintainability
 
 export function resolveRoleByEmail(emailValue, ownerEmail, adminEmails) {

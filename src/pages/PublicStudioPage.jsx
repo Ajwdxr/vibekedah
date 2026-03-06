@@ -135,7 +135,7 @@ export default function PublicStudioPage({ targetUserId, targetUserName, session
                 <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '16px' }}>
                     <div style={{
                         width: 64, height: 64, borderRadius: '16px',
-                        background: 'var(--selangor-red)', color: 'white',
+                        background: 'var(--kedah-red)', color: 'white',
                         display: 'flex', alignItems: 'center', justifyContent: 'center',
                         fontSize: '28px', fontWeight: '900', border: '3px solid black',
                         boxShadow: '4px 4px 0px black', flexShrink: 0
@@ -174,8 +174,8 @@ export default function PublicStudioPage({ targetUserId, targetUserName, session
                         <div style={{ fontSize: '10px', fontWeight: '800', opacity: 0.6, textTransform: 'uppercase' }}>Items</div>
                     </div>
                     <div style={{ flex: 1, background: '#f9f9f9', border: '2px solid black', borderRadius: '10px', padding: '12px', textAlign: 'center' }}>
-                        <div style={{ fontSize: '20px', fontWeight: '900', color: hasLiked ? '#CE1126' : 'black', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px' }}>
-                            <Heart size={18} fill={hasLiked ? '#CE1126' : 'none'} color={hasLiked ? '#CE1126' : 'black'} />
+                        <div style={{ fontSize: '20px', fontWeight: '900', color: hasLiked ? '#D7111B' : 'black', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px' }}>
+                            <Heart size={18} fill={hasLiked ? '#D7111B' : 'none'} color={hasLiked ? '#D7111B' : 'black'} />
                             {likeCount}
                         </div>
                         <div style={{ fontSize: '10px', fontWeight: '800', opacity: 0.6, textTransform: 'uppercase' }}>Likes</div>
@@ -209,7 +209,7 @@ export default function PublicStudioPage({ targetUserId, targetUserName, session
                         border: '3px solid black',
                         borderRadius: '12px',
                         cursor: liking ? 'not-allowed' : 'pointer',
-                        background: hasLiked ? '#CE1126' : 'white',
+                        background: hasLiked ? '#D7111B' : 'white',
                         color: hasLiked ? 'white' : 'black',
                         boxShadow: hasLiked ? '4px 4px 0px black' : '4px 4px 0px black',
                         transition: 'all 0.2s',

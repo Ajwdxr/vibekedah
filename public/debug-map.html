@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Map Identifer</title>
+    <style>
+        path:hover { fill: red !important; cursor: pointer; }
+        .label { font-size: 10px; fill: black; pointer-events: none; }
+    </style>
+</head>
+<body>
+    <div id="svgContainer" style="float:left;"></div>
+    <div id="info" style="float:right; width:300px; max-height:800px; overflow-y:auto; background:white; padding:10px; border:1px solid black;">
+        <table id="idList" border="1" style="width:100%">
+            <tr><th>ID</th><th>Label</th></tr>
+        </table>
+    </div>
+    <script>
+        fetch('kedah-map.svg')
+            .then(res => res.text())
+            .then(svgText => {
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(svgText, 'image/svg+xml');
+                const svg = doc.querySelector('svg');
+                document.getElementById('svgContainer').appendChild(svg);
+                
+                const table = document.getElementById('idList');
+                const paths = svg.querySelectorAll('path');
+                paths.forEach(p => {
+                    const row = table.insertRow();
+                    row.insertCell().innerText = p.id;
+                    const labelCell = row.insertCell();
+                    
+                    p.addEventListener('mouseover', (e) => {
+                        row.style.background = 'yellow';
+                        p.style.fill = 'red';
+                    });
+                    p.addEventListener('mouseout', (e) => {
+                        row.style.background = '';
+                        p.style.fill = '';
+                    });
+                });
+            });
+    </script>
+</body>
+</html>

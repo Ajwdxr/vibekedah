@@ -154,7 +154,7 @@ export default function BuilderDashboard({
         const payload = {
             project_name: newProjectForm.project_name.trim(),
             submission_url: newProjectForm.submission_url.trim(),
-            one_liner: newProjectForm.one_liner.trim() || 'Builder update from VibeSelangor.',
+            one_liner: newProjectForm.one_liner.trim() || 'Builder update from VibeKedah.',
             district: currentUser?.district || 'Unknown',
             builder_name: currentUser?.name || currentUser?.full_name || 'Builder'
         };
@@ -195,7 +195,7 @@ export default function BuilderDashboard({
     }, [session?.user?.id, currentUser?.id]);
 
     const projectBlueprintSteps = [
-        '1. Ideate: pick one local Selangor problem.',
+        '1. Ideate: pick one local Kedah problem.',
         '2. Low-fi Sketch: define 3 core screens.',
         '3. Build Fast: ship core logic before polish.',
         '4. Ship It: publish a working demo link.'
@@ -263,7 +263,7 @@ export default function BuilderDashboard({
                             required
                             value={newProjectForm.project_name}
                             onChange={(e) => setNewProjectForm((prev) => ({ ...prev, project_name: e.target.value }))}
-                            placeholder="e.g. Selangor Vibe App"
+                            placeholder="e.g. Kedah Vibe App"
                             style={{ padding: '11px 12px', border: '2px solid black', borderRadius: 8, fontSize: 14, fontWeight: 700 }}
                         />
                     </div>
@@ -337,7 +337,7 @@ export default function BuilderDashboard({
                         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
                             <div style={{ fontSize: 12, color: '#0f172a', fontWeight: 600 }}>{currentUser?.name || 'Builder'}</div>
                         </div>
-                        <div style={{ marginTop: 2, fontSize: 11, color: '#64748b' }}>{currentUser?.district || 'Selangor'}</div>
+                        <div style={{ marginTop: 2, fontSize: 11, color: '#64748b' }}>{currentUser?.district || 'Kedah'}</div>
                         <div style={{ marginTop: 8, display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 7 }}>
                             <div style={{ borderRadius: 10, border: '1px solid #e2e8f0', background: '#f8fafc', padding: '7px 8px' }}><div style={{ fontSize: 10, color: '#64748b' }}>Logs Submitted</div><div style={{ fontSize: 16, color: '#0f172a', fontWeight: 600 }}>{totalSubs}</div></div>
                             <div style={{ borderRadius: 10, border: '1px solid #e2e8f0', background: '#f8fafc', padding: '7px 8px' }}><div style={{ fontSize: 10, color: '#64748b' }}>Sprint Progress</div><div style={{ fontSize: 16, color: '#0f172a', fontWeight: 600 }}>{progressPct}%</div></div>
@@ -377,7 +377,7 @@ export default function BuilderDashboard({
             {/* Profile Header - Tightened */}
             <div className="neo-card" style={{ border: '3px solid black', boxShadow: '8px 8px 0px black', padding: '20px 24px', background: 'white', marginBottom: '24px' }}>
                 <div style={{ display: 'flex', gap: '24px', alignItems: 'center', flexWrap: isMobileView ? 'wrap' : 'nowrap' }}>
-                    <div style={{ width: '90px', height: '90px', borderRadius: '18px', border: '3px solid black', background: 'var(--selangor-red)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '40px', fontWeight: '950', boxShadow: '4px 4px 0px black', flexShrink: 0 }}>
+                    <div style={{ width: '90px', height: '90px', borderRadius: '18px', border: '3px solid black', background: 'var(--kedah-red)', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '40px', fontWeight: '950', boxShadow: '4px 4px 0px black', flexShrink: 0 }}>
                         {currentUser?.name?.[0] || 'B'}
                     </div>
                     <div style={{ flexGrow: 1 }}>
@@ -408,7 +408,7 @@ export default function BuilderDashboard({
             <div style={{ display: 'flex', gap: '20px', marginBottom: '24px', borderBottom: '2px solid #eee' }}>
                 <button
                     onClick={() => setActiveTab('sprint')}
-                    style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: activeTab === 'sprint' ? '4px solid var(--selangor-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: activeTab === 'sprint' ? 'black' : '#888', transition: 'all 0.2s' }}
+                    style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: activeTab === 'sprint' ? '4px solid var(--kedah-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: activeTab === 'sprint' ? 'black' : '#888', transition: 'all 0.2s' }}
                 >
                     SPRINT DASHBOARD
                 </button>
@@ -528,7 +528,7 @@ export default function BuilderDashboard({
 
                             <div className="neo-card" style={{ border: '3px solid black', boxShadow: '8px 8px 0px black', background: '#fdfdfd', padding: '24px' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '20px' }}>
-                                    <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'var(--selangor-red)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                                    <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'var(--kedah-red)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                                         <Rocket size={20} color="white" />
                                     </div>
                                     <div>
@@ -540,7 +540,7 @@ export default function BuilderDashboard({
                                 <form className="builder-upload-form" onSubmit={handleBuilderUpload} style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
                                     <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                                         <label style={{ fontSize: '10px', fontWeight: '950', color: '#666' }}>PROJECT/BUILD NAME</label>
-                                        <input placeholder="e.g. Selangor Vibe App" required value={newUpload.project} onChange={(e) => setNewUpload({ ...newUpload, project: e.target.value })} style={{ padding: '12px', border: '2px solid black', borderRadius: '8px', fontSize: '14px', fontWeight: '700' }} />
+                                        <input placeholder="e.g. Kedah Vibe App" required value={newUpload.project} onChange={(e) => setNewUpload({ ...newUpload, project: e.target.value })} style={{ padding: '12px', border: '2px solid black', borderRadius: '8px', fontSize: '14px', fontWeight: '700' }} />
                                     </div>
 
                                     <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>

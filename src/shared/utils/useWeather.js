@@ -1,8 +1,8 @@
 ﻿import { useState, useEffect } from 'react';
 
-// Coordinates for Shah Alam, Selangor (approximate center)
-const SELANGOR_LAT = 3.0738;
-const SELANGOR_LON = 101.5183;
+// Coordinates for Alor Setar, Kedah (approximate center)
+const KEDAH_LAT = 6.1248;
+const KEDAH_LON = 100.3678;
 
 export function useWeather() {
     const [weather, setWeather] = useState(null);
@@ -15,7 +15,7 @@ export function useWeather() {
         async function fetchWeather() {
             try {
                 // Open-Meteo API for current temperature and weathercode
-                const url = `https://api.open-meteo.com/v1/forecast?latitude=${SELANGOR_LAT}&longitude=${SELANGOR_LON}&current_weather=true&timezone=auto`;
+                const url = `https://api.open-meteo.com/v1/forecast?latitude=${KEDAH_LAT}&longitude=${KEDAH_LON}&current_weather=true&timezone=auto`;
                 const response = await fetch(url);
                 if (!response.ok) {
                     throw new Error(`Weather API error: ${response.status}`);
@@ -73,4 +73,3 @@ function getWeatherDescription(code) {
     if (code === 96 || code === 99) return 'Thunderstorm with slight and heavy hail';
     return 'Unknown';
 }
-

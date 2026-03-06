@@ -3,7 +3,7 @@ import { supabase } from '../shared/lib/supabase';
 import { Trophy, FileText, MapPin, Search, Zap, Star, TrendingUp, Users, Medal, Globe, ChevronUp, ChevronDown } from 'lucide-react';
 
 const LEVEL_LABELS = ['', 'Newbie', 'Junior', 'Builder', 'Senior', 'Expert', 'Pro', 'Legendary'];
-const LEVEL_COLORS = ['', '#6b7280', '#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6', '#CE1126'];
+const LEVEL_COLORS = ['', '#6b7280', '#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6', '#D7111B'];
 
 const RankBadge = ({ rank }) => {
     const colors = { 1: '#f5d000', 2: '#9ca3af', 3: '#cd7c3a' };
@@ -61,7 +61,7 @@ const BuilderCard = ({ item, index, isTop3, searchTerm, districtFilter }) => {
             <div style={{
                 width: '36px', height: '36px', flexShrink: 0,
                 borderRadius: '10px', border: '2px solid black',
-                background: isTop3 ? 'var(--selangor-red)' : '#e5e7eb',
+                background: isTop3 ? 'var(--kedah-red)' : '#e5e7eb',
                 color: isTop3 ? 'white' : '#111',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 fontWeight: '900', fontSize: '15px',
@@ -86,7 +86,7 @@ const BuilderCard = ({ item, index, isTop3, searchTerm, districtFilter }) => {
             </div>
             {/* Score */}
             <div style={{ textAlign: 'right', flexShrink: 0 }}>
-                <div style={{ fontWeight: '900', fontSize: '15px', color: isTop3 ? 'var(--selangor-red)' : '#111' }}>
+                <div style={{ fontWeight: '900', fontSize: '15px', color: isTop3 ? 'var(--kedah-red)' : '#111' }}>
                     {Math.floor(item.score).toLocaleString()}
                 </div>
                 <div style={{ fontSize: '9px', opacity: 0.4, fontWeight: '700' }}>pts</div>
@@ -183,7 +183,7 @@ export default function BuilderLeaderboard({ isMobileView }) {
                 {/* Header */}
                 <div style={{ textAlign: 'center', marginBottom: isMobileView ? '20px' : '40px' }}>
                     <div className="pill pill-red" style={{ marginBottom: '10px' }}>LEADERBOARD</div>
-                    <h2 className="text-huge" style={{ marginBottom: '8px', fontSize: isMobileView ? '28px' : undefined }}>Top Selangor Builders</h2>
+                    <h2 className="text-huge" style={{ marginBottom: '8px', fontSize: isMobileView ? '28px' : undefined }}>Top Kedah Builders</h2>
                     {!isMobileView && (
                         <p style={{ maxWidth: '560px', margin: '0 auto', opacity: 0.7, fontSize: '15px' }}>
                             Ranking based on sprint velocity, community engagement, and total Vibes earned.
@@ -198,7 +198,7 @@ export default function BuilderLeaderboard({ isMobileView }) {
                     marginBottom: isMobileView ? '12px' : '16px'
                 }}>
                     <StatCard icon={<Users />} label="Registered" value={leaderboardData.length} isMobileView={isMobileView} />
-                    <StatCard icon={<Zap />} label="Total Vibes" value={totalVibes.toLocaleString()} color="#CE1126" isMobileView={isMobileView} />
+                    <StatCard icon={<Zap />} label="Total Vibes" value={totalVibes.toLocaleString()} color="#D7111B" isMobileView={isMobileView} />
                     <StatCard icon={<FileText />} label="Submitted" value={totalLogs} color="#059669" isMobileView={isMobileView} />
                     <StatCard icon={<Globe />} label="Districts" value={districts.length} color="#3b82f6" isMobileView={isMobileView} />
                 </div>
@@ -379,16 +379,16 @@ export default function BuilderLeaderboard({ isMobileView }) {
                                     }}>{topThree[0].name[0]}</div>
                                     <div style={{
                                         position: 'absolute', bottom: '-4px', right: '-4px',
-                                        background: 'var(--selangor-red)', color: 'white', border: '2px solid black', borderRadius: '50%',
+                                        background: 'var(--kedah-red)', color: 'white', border: '2px solid black', borderRadius: '50%',
                                         width: isMobileView ? '22px' : '32px', height: isMobileView ? '22px' : '32px',
                                         display: 'flex', alignItems: 'center', justifyContent: 'center',
                                         fontWeight: '900', fontSize: isMobileView ? '11px' : '16px'
                                     }}>1</div>
                                 </div>
                                 <div style={{ fontWeight: '900', fontSize: isMobileView ? '12px' : '18px', width: '100%', marginBottom: '1px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{topThree[0].name}</div>
-                                <div style={{ fontSize: isMobileView ? '9px' : '12px', fontWeight: '800', color: 'var(--selangor-red)', marginBottom: '6px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2px' }}><MapPin size={isMobileView ? 8 : 11} />{topThree[0].district}</div>
+                                <div style={{ fontSize: isMobileView ? '9px' : '12px', fontWeight: '800', color: 'var(--kedah-red)', marginBottom: '6px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2px' }}><MapPin size={isMobileView ? 8 : 11} />{topThree[0].district}</div>
                                 <div className="neo-card no-jitter" style={{ width: '100%', height: isMobileView ? '54px' : '120px', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '4px', border: '2px solid black', boxShadow: isMobileView ? '3px 3px 0 black' : '8px 8px 0 black' }}>
-                                    <div style={{ fontSize: isMobileView ? '16px' : '28px', fontWeight: '900', color: 'var(--selangor-red)' }}>{Math.floor(topThree[0].score).toLocaleString()}</div>
+                                    <div style={{ fontSize: isMobileView ? '16px' : '28px', fontWeight: '900', color: 'var(--kedah-red)' }}>{Math.floor(topThree[0].score).toLocaleString()}</div>
                                     <div style={{ fontSize: '8px', fontWeight: '900', opacity: 0.5, textTransform: 'uppercase' }}>total pts</div>
                                 </div>
                             </div>
@@ -479,7 +479,7 @@ export default function BuilderLeaderboard({ isMobileView }) {
                                                 </td>
                                                 <td style={{ padding: '16px 20px' }}>
                                                     <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                                                        <div style={{ width: '38px', height: '38px', borderRadius: '10px', border: '2.5px solid black', background: isTop3 ? 'var(--selangor-red)' : '#eee', color: isTop3 ? 'white' : 'black', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '900', fontSize: '16px' }}>
+                                                        <div style={{ width: '38px', height: '38px', borderRadius: '10px', border: '2.5px solid black', background: isTop3 ? 'var(--kedah-red)' : '#eee', color: isTop3 ? 'white' : 'black', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '900', fontSize: '16px' }}>
                                                             {(item.name || 'A')[0].toUpperCase()}
                                                         </div>
                                                         <div style={{ fontWeight: '900', fontSize: '15px' }}>{item.name}</div>
@@ -493,7 +493,7 @@ export default function BuilderLeaderboard({ isMobileView }) {
                                                 </td>
                                                 <td style={{ padding: '16px 20px', fontWeight: '800', fontSize: '14px' }}>{item.projects}</td>
                                                 <td style={{ padding: '16px 20px', fontWeight: '800', fontSize: '14px' }}>{item.vibes.toLocaleString()}</td>
-                                                <td style={{ padding: '16px 20px', fontWeight: '900', fontSize: '18px', textAlign: 'right', color: isTop3 ? 'var(--selangor-red)' : 'black' }}>
+                                                <td style={{ padding: '16px 20px', fontWeight: '900', fontSize: '18px', textAlign: 'right', color: isTop3 ? 'var(--kedah-red)' : 'black' }}>
                                                     {Math.floor(item.score).toLocaleString()}
                                                 </td>
                                             </tr>

@@ -93,7 +93,7 @@ export default function AddClassModal({
                         <label style={labelStyle}>PROGRAM TITLE</label>
                         <input
                             className="builder-upload-input"
-                            placeholder="e.g., VibeSelangor Feb Program"
+                            placeholder="e.g., VibeKedah Feb Program"
                             value={newClass.title}
                             onChange={(e) => setNewClass({ ...newClass, title: e.target.value })}
                             style={inputStyle}

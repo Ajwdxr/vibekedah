@@ -110,7 +110,7 @@ const LandingPage = ({
         const projectCount = programSubs.filter((s) => hasProjectLink(s)).length;
 
         return [
-            `[PROGRAM] ${active.row?.title || 'VibeSelangor Program'} (${active.row?.status || 'Scheduled'})`,
+            `[PROGRAM] ${active.row?.title || 'VibeKedah Program'} (${active.row?.status || 'Scheduled'})`,
             `[WINDOW] ${active.start.toLocaleDateString()} -> ${active.end.toLocaleDateString()}`,
             `[METRIC] Builders: ${buildersSet.size} | Ideas: ${ideaCount} | Projects: ${projectCount}`
         ];
@@ -235,9 +235,9 @@ const LandingPage = ({
         if (!text) setChatInput('');
 
         // Handle Special Commands
-        if (lowerInput === 'boot ijamos' || lowerInput === 'ijamos') {
+        if (lowerInput === 'boot kororoos' || lowerInput === 'kororoos' || lowerInput === 'boot ijamos' || lowerInput === 'ijamos') {
             setTimeout(() => {
-                setChatMessages(prev => [...prev, { role: 'bot', text: "[ SYSTEM ] BOOT_SEQUENCE: INITIALIZING_IJAM_OS... (b áµ”â–½áµ”)b" }]);
+                setChatMessages(prev => [...prev, { role: 'bot', text: "[ SYSTEM ] BOOT_SEQUENCE: INITIALIZING_KIRORO_OS... (b ᵔ▽ᵔ)b" }]);
                 setTimeout(() => {
                     setPublicPage('ijamos');
                     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -252,7 +252,7 @@ const LandingPage = ({
             setTimeout(() => {
                 setChatMessages(prev => [...prev, {
                     role: 'bot',
-                    text: `[ VIBE_STATS ]\nâš¡ ACTIVE_BUILDERS: ${builderCount}\nðŸš€ PROJECTS_SHIPPED: ${projectCount}\nðŸ”¥ STATUS: MAXIMUM_VIBE\n\nSelangor tengah membara ni bro! (â˜†â–½â˜†)`
+                    text: `[ VIBE_STATS ]\nâš¡ ACTIVE_BUILDERS: ${builderCount}\nðŸš€ PROJECTS_SHIPPED: ${projectCount}\nðŸ”¥ STATUS: MAXIMUM_VIBE\n\nKedah tengah membara ni bro! (â˜†â–½â˜†)`
                 }]);
             }, 600);
             return;
@@ -311,7 +311,7 @@ const LandingPage = ({
     };
 
     const SUGGESTED_QUESTIONS = [
-        "boot ijamos",
+        "boot kororoos",
         "stats",
         "macam mana nak join?",
         "apa itu necb?",
@@ -338,7 +338,7 @@ const LandingPage = ({
     const [typedGreeting, setTypedGreeting] = useState('');
     const [typingPhase, setTypingPhase] = useState('command'); // command -> timestamp -> greeting
 
-    // Weather Fetching (Shah Alam, Selangor)
+    // Weather Fetching (Alor Setar, Kedah)
     useEffect(() => {
         const fetchWeather = async () => {
             try {
@@ -385,7 +385,7 @@ const LandingPage = ({
             { label: "PROJECTS_COMMITTED", value: projectCount, color: "marquee-yellow" },
             { label: "LATEST_DROP", value: latestProject ? `${latestProject.project_name}` : "WAITING", color: "marquee-red" },
             { label: "VIBE_LEVEL", value: "MAXIMUM", color: "marquee-green" },
-            { label: "LOCATION", value: "SELANGOR, MY", color: "marquee-yellow" },
+            { label: "LOCATION", value: "KEDAH, MY", color: "marquee-yellow" },
         ];
 
         const marqueeRef = useRef(null);
@@ -457,7 +457,7 @@ const LandingPage = ({
 
         return (
             <div style={{ position: 'relative', width: size, height: size }}>
-                <div style={{ background: 'var(--selangor-red)', padding: '4px', borderRadius: '6px', width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <div style={{ background: 'var(--brand-primary)', padding: '4px', borderRadius: '6px', width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <svg viewBox="0 0 24 24" width={size * 0.75} height={size * 0.75} fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                         <rect x="3" y="11" width="18" height="10" rx="2" />
                         <circle cx="12" cy="5" r="2" />
@@ -537,13 +537,13 @@ const LandingPage = ({
             if (eventGreeting) {
                 finalGreetingLines.push(eventGreeting);
             }
-            finalGreetingLines.push("Semua orang boleh akses IjamOS sekarang!");
+            finalGreetingLines.push("Semua orang boleh akses KiroroOs sekarang!");
         }
         if (isMobileView) {
-            finalGreetingLines.push("Use the IjamOS icon on Home to open IjamOS.");
+            finalGreetingLines.push("Use the KiroroOs icon on Home to open KiroroOs.");
             finalGreetingLines.push("This website is optimized for PWA.");
         } else {
-            finalGreetingLines.push("Use OPEN IJAMOS to launch IjamOS.");
+            finalGreetingLines.push("Use OPEN KOROROOS to launch KiroroOs.");
             finalGreetingLines.push("Use OPEN CHAT for IJAM_BOT conversation.");
         }
 
@@ -602,14 +602,14 @@ const LandingPage = ({
 
     const loadMapGeometry = async () => {
         try {
-            const response = await fetch(`${import.meta.env.BASE_URL}selangor-parlimen.svg`);
+            const response = await fetch(`${import.meta.env.BASE_URL}kedah-parlimen.svg`);
             const svgText = await response.text();
             const parser = new DOMParser();
             const doc = parser.parseFromString(svgText, 'image/svg+xml');
             const svgNS = 'http://www.w3.org/2000/svg';
             const scratchSvg = document.createElementNS(svgNS, 'svg');
-            scratchSvg.setAttribute('width', '660');
-            scratchSvg.setAttribute('height', '724');
+            scratchSvg.setAttribute('width', '423');
+            scratchSvg.setAttribute('height', '418');
             scratchSvg.style.position = 'absolute';
             scratchSvg.style.opacity = '0';
             scratchSvg.style.pointerEvents = 'none';
@@ -622,10 +622,11 @@ const LandingPage = ({
                     const fill = extractFillFromStyle(style);
                     const id = pathEl.getAttribute('id') || `region-${index}`;
 
-                    if (!d || !style.includes('fill:') || !style.includes('stroke:#000000') || !style.includes('stroke-width:2')) {
+                    if (!d || !style.includes('fill:') || !style.includes('stroke:#000000')) {
                         return null;
                     }
                     if (!fill.startsWith('#')) return null;
+
 
                     const probePath = document.createElementNS(svgNS, 'path');
                     probePath.setAttribute('d', d);
@@ -675,7 +676,7 @@ const LandingPage = ({
             document.body.removeChild(scratchSvg);
             setMapRegions(annotatedRegions);
         } catch (error) {
-            console.error('Failed to load Selangor map geometry', error);
+            console.error('Failed to load Kedah map geometry', error);
             setMapRegions([]);
         }
     };
@@ -726,7 +727,7 @@ const LandingPage = ({
                 id: `project-${item.id}`,
                 submission_url: item.submission_url,
                 project_name: item.project_name || 'Untitled Project',
-                one_liner: item.one_liner || 'Builder update from VibeSelangor community.',
+                one_liner: item.one_liner || 'Builder update from VibeKedah community.',
                 builder_profile: profiles.find(p => p.id === item.user_id)
             }));
 
@@ -952,7 +953,7 @@ const LandingPage = ({
         ? {
             position: 'relative',
             minHeight: 'var(--app-vh, 100vh)',
-            background: "linear-gradient(160deg, rgba(120,0,16,0.42), rgba(198,20,42,0.26) 42%, rgba(234,179,8,0.24) 100%), url('/wallpapers/selangor-mobile.jpg') center / cover no-repeat"
+            background: "linear-gradient(160deg, rgba(120,0,16,0.42), rgba(198,20,42,0.26) 42%, rgba(234,179,8,0.24) 100%), url('/wallpapers/kedah-mobile.jpg') center / cover no-repeat"
         }
         : { position: 'relative' };
 
@@ -1019,14 +1020,14 @@ const LandingPage = ({
                 <div className="hero-aura" />
                 <div className="container grid-12">
                     {!isMobileView && <div style={{ gridColumn: 'span 5' }}>
-                        <div className="pill pill-red" style={{ marginBottom: '12px' }}>SELANGOR BUILDER SPRINT 2026</div>
+                        <div className="pill pill-red" style={{ marginBottom: '12px' }}>KEDAH BUILDER SPRINT 2026</div>
                         <h1 className="text-huge">Build real apps in 7 days.<br />No code. Just vibes.</h1>
                         <button className="btn btn-outline" style={{ marginTop: '10px', padding: '8px 14px', fontSize: '11px' }} onClick={() => setShowHeroDetails((prev) => !prev)}>
                             {showHeroDetails ? 'Hide details' : 'Show details'}
                         </button>
                         {showHeroDetails && (
                             <p style={{ marginTop: '12px', fontSize: '13px', lineHeight: 1.55, maxWidth: '560px' }}>
-                                VibeSelangor helps anyone ship a practical app using AI tools, guided sprint tasks, and community support.
+                                VibeKedah helps anyone ship a practical app using AI tools, guided sprint tasks, and community support.
                                 Start small, launch fast, and improve with real feedback.
                             </p>
                         )}
@@ -1039,7 +1040,7 @@ const LandingPage = ({
                                         Join Cohort
                                     </button>
                                     <button className="btn btn-outline" style={{ padding: '8px 12px', fontSize: '10px' }} onClick={() => { setPublicPage('ijamos'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>
-                                        Open IjamOS
+                                        Open KiroroOs
                                     </button>
                                     <button
                                         onClick={() => setIsTerminalEnlarged(true)}
@@ -1049,7 +1050,7 @@ const LandingPage = ({
                                     </button>
                                 </div>
                                 <div className="weather-widget" style={{ display: 'flex', alignItems: 'center', gap: '8px', fontFamily: 'monospace', fontWeight: '800', fontSize: '12px', color: '#444' }}>
-                                    <span className="weather-location" style={{ opacity: 0.6 }}>SELANGOR:</span>
+                                    <span className="weather-location" style={{ opacity: 0.6 }}>KEDAH:</span>
                                     <div className="weather-temp" style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                                         <WeatherIcon condition={weatherData.condition} />
                                         <span>{weatherData.temp}Â°C</span>
@@ -1061,7 +1062,7 @@ const LandingPage = ({
                                 style={{ background: '#000', borderRadius: '12px', padding: '16px 20px', marginTop: '20px', flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', minHeight: '210px' }}
                             >
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                                    <div className="terminal-prompt" style={{ color: 'var(--selangor-red)', fontFamily: 'monospace', fontSize: '13px', lineHeight: 1.4, display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px' }}>
+                                    <div className="terminal-prompt" style={{ color: 'var(--brand-primary)', fontFamily: 'monospace', fontSize: '13px', lineHeight: 1.4, display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px' }}>
                                         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                                             <span style={{ wordBreak: 'break-all' }}>{TERMINAL_CONTEXT}</span>
                                         </div>
@@ -1171,7 +1172,7 @@ const LandingPage = ({
                                     </button>
                                     <div style={{ flex: 1 }}>
                                         <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '4px', marginBottom: '2px' }}>
-                                            <span className="terminal-bot-label" style={{ color: 'var(--selangor-red)', fontSize: '10px', fontWeight: '950', fontFamily: 'monospace', letterSpacing: '1px' }}>IJAM_BOT</span>
+                                            <span className="terminal-bot-label" style={{ color: 'var(--brand-primary)', fontSize: '10px', fontWeight: '950', fontFamily: 'monospace', letterSpacing: '1px' }}>IJAM_BOT</span>
                                             <span style={{ color: '#666', fontSize: '9px', fontFamily: 'monospace' }}>{typedTimestamp}</span>
                                         </div>
                                         <p className="terminal-greeting" style={{ color: '#22c55e', fontWeight: 'bold', fontFamily: 'monospace', fontSize: '12px', lineHeight: 1.4, minHeight: '1.2em', whiteSpace: 'pre-wrap' }}>
@@ -1192,7 +1193,7 @@ const LandingPage = ({
                                         style={{ background: 'white', border: '4px solid black', boxShadow: '12px 12px 0px black', padding: '40px', maxWidth: '400px', width: '100%', textAlign: 'center' }}
                                         onClick={e => e.stopPropagation()}
                                     >
-                                        <div style={{ background: 'var(--selangor-red)', width: '80px', height: '80px', margin: '0 auto 24px', borderRadius: '20px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                                        <div style={{ background: 'var(--brand-primary)', width: '80px', height: '80px', margin: '0 auto 24px', borderRadius: '20px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                                             <IjamBotMascot size={64} mousePos={mousePos} />
                                         </div>
                                         <h2 style={{ fontSize: '28px', marginBottom: '16px' }}>Hello! I'm IJAM_BOT</h2>
@@ -1217,7 +1218,7 @@ const LandingPage = ({
                                     )}
                                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: isMobileView ? '8px' : '20px', padding: isMobileView ? '10px 12px' : '0 20px', borderBottom: isMobileView ? '1px solid #1f1f1f' : 'none' }}>
                                         <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
-                                            <Bot size={24} color="var(--selangor-red)" />
+                                            <Bot size={24} color="var(--brand-primary)" />
                                             <h2 style={{ color: 'white', fontFamily: 'monospace', margin: 0, fontSize: isMobileView ? '13px' : '24px' }}>IJAM_BOT_CONSOLE v1.0</h2>
 
                                             {/* Mode Toggle */}
@@ -1225,7 +1226,7 @@ const LandingPage = ({
                                                 <button
                                                     onClick={() => setChatMode('local')}
                                                     style={{
-                                                        background: chatMode === 'local' ? 'var(--selangor-red)' : 'transparent',
+                                                        background: chatMode === 'local' ? 'var(--brand-primary)' : 'transparent',
                                                         color: 'white', border: 'none', padding: isMobileView ? '3px 8px' : '4px 12px', borderRadius: '4px', fontSize: isMobileView ? '9px' : '10px', fontWeight: 'bold', cursor: 'pointer', transition: 'all 0.2s', fontFamily: 'monospace'
                                                     }}
                                                 >
@@ -1244,7 +1245,7 @@ const LandingPage = ({
                                         </div>
                                         <button
                                             onClick={() => setIsTerminalEnlarged(false)}
-                                            style={{ background: 'var(--selangor-red)', color: 'white', border: 'none', padding: isMobileView ? '8px 10px' : '10px 20px', borderRadius: '6px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', fontWeight: 'bold', fontSize: isMobileView ? '11px' : '14px' }}
+                                            style={{ background: 'var(--brand-primary)', color: 'white', border: 'none', padding: isMobileView ? '8px 10px' : '10px 20px', borderRadius: '6px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px', fontWeight: 'bold', fontSize: isMobileView ? '11px' : '14px' }}
                                         >
                                             <Minimize2 size={16} /> {isMobileView ? 'CLOSE' : 'CLOSE_TERMINAL'}
                                         </button>
@@ -1253,7 +1254,7 @@ const LandingPage = ({
                                     <div style={{ flex: 1, background: '#0a0a0a', border: isMobileView ? 'none' : '2px solid #333', borderRadius: isMobileView ? '0' : '12px', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
                                         {/* Boot Logs */}
                                         <div style={{ padding: isMobileView ? '14px 14px' : '24px 40px', background: '#000', borderBottom: '1px solid #222' }}>
-                                            <div style={{ color: 'var(--selangor-red)', fontFamily: 'monospace', fontSize: '14px', marginBottom: '8px' }}>{TERMINAL_CONTEXT} {currentTime.toLocaleTimeString()}</div>
+                                            <div style={{ color: 'var(--brand-primary)', fontFamily: 'monospace', fontSize: '14px', marginBottom: '8px' }}>{TERMINAL_CONTEXT} {currentTime.toLocaleTimeString()}</div>
                                             <p style={{ color: 'white', fontFamily: 'monospace', margin: 0 }}>{typedCommand}</p>
                                         </div>
 
@@ -1263,7 +1264,7 @@ const LandingPage = ({
                                             <div style={{ display: 'flex', gap: '20px', alignItems: 'flex-start' }}>
                                                 <IjamBotMascot size={48} mousePos={mousePos} />
                                                 <div style={{ flex: 1 }}>
-                                                    <div style={{ color: 'var(--selangor-red)', fontSize: '12px', fontWeight: '950', marginBottom: '4px' }}>IJAM_BOT @ {staticGreeting.timestamp}</div>
+                                                    <div style={{ color: 'var(--brand-primary)', fontSize: '12px', fontWeight: '950', marginBottom: '4px' }}>IJAM_BOT @ {staticGreeting.timestamp}</div>
                                                     <p style={{ color: '#22c55e', fontSize: '20px', fontWeight: 'bold', margin: 0 }}>{staticGreeting.text}</p>
                                                 </div>
                                             </div>
@@ -1272,8 +1273,8 @@ const LandingPage = ({
                                             {chatMessages.map((msg, i) => (
                                                 <div key={i} style={{ display: 'flex', gap: '20px', alignItems: 'flex-start', alignSelf: msg.role === 'user' ? 'flex-end' : 'flex-start' }}>
                                                     {msg.role === 'bot' && <IjamBotMascot size={48} mousePos={mousePos} />}
-                                                    <div style={{ flex: 1, background: msg.role === 'user' ? 'var(--selangor-red)' : '#111', padding: '16px 20px', borderRadius: '12px', border: msg.role === 'bot' ? '1px solid #333' : 'none', maxWidth: '600px' }}>
-                                                        <div style={{ color: msg.role === 'user' ? 'white' : 'var(--selangor-red)', fontSize: '11px', fontWeight: '950', marginBottom: '8px' }}>
+                                                    <div style={{ flex: 1, background: msg.role === 'user' ? 'var(--brand-primary)' : '#111', padding: '16px 20px', borderRadius: '12px', border: msg.role === 'bot' ? '1px solid #333' : 'none', maxWidth: '600px' }}>
+                                                        <div style={{ color: msg.role === 'user' ? 'white' : 'var(--brand-primary)', fontSize: '11px', fontWeight: '950', marginBottom: '8px' }}>
                                                             {msg.role === 'user' ? 'YOU' : 'IJAM_BOT'}
                                                         </div>
                                                         <p style={{ color: 'white', margin: 0, fontSize: '18px', fontFamily: 'monospace' }}>{msg.text}</p>
@@ -1290,7 +1291,7 @@ const LandingPage = ({
                                                     key={i}
                                                     onClick={() => handleSendMessage(null, q)}
                                                     style={{ background: '#111', border: '1px solid #333', color: '#999', padding: '6px 12px', borderRadius: '20px', fontSize: '12px', cursor: 'pointer', fontFamily: 'monospace', transition: 'all 0.2s' }}
-                                                    onMouseEnter={e => { e.currentTarget.style.borderColor = 'var(--selangor-red)'; e.currentTarget.style.color = 'white'; }}
+                                                    onMouseEnter={e => { e.currentTarget.style.borderColor = 'var(--brand-primary)'; e.currentTarget.style.color = 'white'; }}
                                                     onMouseLeave={e => { e.currentTarget.style.borderColor = '#333'; e.currentTarget.style.color = '#999'; }}
                                                 >
                                                     {q}
@@ -1311,7 +1312,7 @@ const LandingPage = ({
                                             <button
                                                 type="submit"
                                                 disabled={isAiLoading}
-                                                style={{ background: 'var(--selangor-red)', color: 'white', border: 'none', padding: isMobileView ? '11px 14px' : '16px 32px', borderRadius: '8px', cursor: 'pointer', fontWeight: 'bold', fontSize: isMobileView ? '12px' : '14px', opacity: isAiLoading ? 0.5 : 1 }}
+                                                style={{ background: 'var(--brand-primary)', color: 'white', border: 'none', padding: isMobileView ? '11px 14px' : '16px 32px', borderRadius: '8px', cursor: 'pointer', fontWeight: 'bold', fontSize: isMobileView ? '12px' : '14px', opacity: isAiLoading ? 0.5 : 1 }}
                                             >
                                                 {isAiLoading ? 'THINKING...' : 'SEND_VIBE'}
                                             </button>
@@ -1325,7 +1326,7 @@ const LandingPage = ({
             </section>}
 
             {/* Map Section */}
-            {(!isMobileView || isMapOnlyView) && <section id="map" style={isMobileView ? { borderTop: 'none', padding: '28px 12px 92px', height: 'var(--app-vh, 100vh)', overflow: 'hidden', position: 'relative', background: isMapOnlyView ? 'transparent' : "linear-gradient(160deg, rgba(120,0,16,0.42), rgba(198,20,42,0.26) 42%, rgba(234,179,8,0.24) 100%), url('/wallpapers/selangor-mobile.jpg') center / cover no-repeat" } : { borderTop: '3px solid black', padding: '40px 0' }}>
+            {(!isMobileView || isMapOnlyView) && <section id="map" style={isMobileView ? { borderTop: 'none', padding: '28px 12px 92px', height: 'var(--app-vh, 100vh)', overflow: 'hidden', position: 'relative', background: isMapOnlyView ? 'transparent' : "linear-gradient(160deg, rgba(21,128,61,0.42), rgba(22,163,74,0.26) 42%, rgba(255,236,0,0.24) 100%), url('/wallpapers/kedah-mobile.png') center / cover no-repeat" } : { borderTop: '3px solid black', padding: '40px 0' }}>
                 {isMobileView && isMapOnlyView && (
                     <div style={{ position: 'relative', zIndex: 3, width: '100%', maxWidth: 980, margin: '0 auto' }}>
                         <MobileStatusBar
@@ -1399,7 +1400,7 @@ const LandingPage = ({
                                         ? `Hover district: ${DISTRICT_INFO[hoveredRegionData.districtKey]?.name || hoveredRegionData.districtKey}`
                                         : 'Hover over regions to inspect the map.'}
                                 {(selectedDistrictKey || hoveredRegionData?.districtKey) && (
-                                    <span style={{ fontWeight: '900', color: 'var(--selangor-red)', marginLeft: '12px' }}>
+                                    <span style={{ fontWeight: '900', color: 'var(--brand-primary)', marginLeft: '12px' }}>
                                         | {(() => {
                                             const districtKey = selectedDistrictKey || hoveredRegionData.districtKey;
                                             if (mapViewMode === 'builders') {
@@ -1414,7 +1415,7 @@ const LandingPage = ({
                                 )}
                             </p>
                             <p style={{ fontSize: '12px', marginTop: '8px', opacity: 0.72 }}>
-                                Discover what Selangor builders are shipping this week and get inspired to launch your own project.
+                                Discover what Kedah builders are shipping this week and get inspired to launch your own project.
                             </p>
                             <div className={`neo-card no-jitter showcase-card${selectedDistrictName ? ' is-open' : ''}`} style={isMobileView ? { marginTop: 12, border: '1px solid rgba(255,255,255,0.82)', boxShadow: 'none', borderRadius: 18, backdropFilter: 'blur(12px)', background: 'rgba(255,255,255,0.64)', padding: 14 } : { marginTop: '20px', border: '2px solid black', boxShadow: '6px 6px 0px black', padding: '20px' }}>
                                 <h3 style={{ fontSize: '22px', marginBottom: '10px' }}>
@@ -1462,7 +1463,7 @@ const LandingPage = ({
                                                     <div style={{ fontSize: '14px', fontWeight: 800 }}>{item.name}</div>
                                                     <div style={{ fontSize: '12px', opacity: 0.78, display: 'flex', alignItems: 'center', gap: '4px' }}>
                                                         {item.handle && (
-                                                            <span style={{ textDecoration: 'none', color: 'var(--selangor-red)', fontWeight: 600 }}>
+                                                            <span style={{ textDecoration: 'none', color: 'var(--brand-primary)', fontWeight: 600 }}>
                                                                 {item.handle.startsWith('@') ? item.handle : `@${item.handle}`}
                                                             </span>
                                                         )}
@@ -1499,13 +1500,13 @@ const LandingPage = ({
                     <div style={{ gridColumn: isMobileView ? 'span 12' : 'span 7', minHeight: 0, display: 'flex', justifyContent: 'center', width: '100%' }}>
                         <div className="neo-card no-jitter map-card" style={isMobileView ? { border: '1px solid rgba(255,255,255,0.58)', boxShadow: '0 10px 24px rgba(15,23,42,0.14)', borderRadius: 22, backdropFilter: 'blur(18px) saturate(1.08)', background: 'rgba(255,244,244,0.34)', display: 'flex', justifyContent: isMapInsightCollapsed ? 'center' : 'flex-start', alignItems: 'center', position: 'relative', padding: isTabletView ? 18 : 14, width: '100%', maxWidth: isTabletView ? 'min(94vw, 900px)' : 'min(99vw, 620px)', height: '100%', minHeight: isTabletView ? 'calc(var(--app-vh, 100vh) - 200px)' : (isMapInsightCollapsed ? 'calc(var(--app-vh, 100vh) - 176px)' : 'calc(var(--app-vh, 100vh) - 190px)'), margin: '16px auto 0' } : { border: '3px solid black', boxShadow: '12px 12px 0px black', display: 'flex', justifyContent: 'center', position: 'relative' }}>
                             <a
-                                href="https://www.selangor.gov.my/"
+                                href="https://www.kedah.gov.my/"
                                 target="_blank"
                                 rel="noreferrer"
                                 style={{ position: 'absolute', top: '24px', right: '24px', zIndex: 10, cursor: 'pointer', textDecoration: 'none', color: 'inherit' }}
                                 onClick={() => setSelectedDistrictKey(null)}
                             >
-                                <div className="selangor-title" style={{ fontSize: '14px', fontWeight: '950', letterSpacing: '2px', opacity: 0.6 }}>SELANGOR DARUL EHSAN</div>
+                                <div className="kedah-title" style={{ fontSize: '14px', fontWeight: '950', letterSpacing: '2px', opacity: 0.6 }}>KEDAH DARUL AMAN</div>
                             </a>
                             <div style={{ position: 'absolute', bottom: '24px', right: isMobileView ? '12px' : '24px', display: 'flex', gap: '10px', zIndex: 10 }}>
                                 <button
@@ -1518,10 +1519,10 @@ const LandingPage = ({
                                             height: 50,
                                             padding: 0,
                                             borderRadius: 14,
-                                            border: mapViewMode === 'builders' ? '1px solid rgba(239,68,68,0.55)' : '1px solid rgba(15,23,42,0.24)',
-                                            background: mapViewMode === 'builders' ? 'rgba(239,68,68,0.92)' : 'rgba(255,244,244,0.52)',
+                                            border: mapViewMode === 'builders' ? '1px solid var(--brand-primary)' : '1px solid rgba(15,23,42,0.24)',
+                                            background: mapViewMode === 'builders' ? 'var(--brand-primary)' : 'rgba(255,244,244,0.52)',
                                             color: mapViewMode === 'builders' ? '#fff' : '#0f172a',
-                                            boxShadow: mapViewMode === 'builders' ? '0 8px 16px rgba(239,68,68,0.28)' : '0 6px 14px rgba(15,23,42,0.14)',
+                                            boxShadow: mapViewMode === 'builders' ? '0 8px 16px rgba(21,128,61,0.28)' : '0 6px 14px rgba(15,23,42,0.14)',
                                             backdropFilter: 'blur(10px)'
                                         }
                                         : { padding: '10px', border: '2px solid black', borderRadius: '10px', boxShadow: mapViewMode === 'builders' ? '3px 3px 0px black' : 'none' }}
@@ -1538,10 +1539,10 @@ const LandingPage = ({
                                             height: 50,
                                             padding: 0,
                                             borderRadius: 14,
-                                            border: mapViewMode === 'projects' ? '1px solid rgba(239,68,68,0.55)' : '1px solid rgba(15,23,42,0.24)',
-                                            background: mapViewMode === 'projects' ? 'rgba(239,68,68,0.92)' : 'rgba(255,244,244,0.52)',
+                                            border: mapViewMode === 'projects' ? '1px solid var(--brand-primary)' : '1px solid rgba(15,23,42,0.24)',
+                                            background: mapViewMode === 'projects' ? 'var(--brand-primary)' : 'rgba(255,244,244,0.52)',
                                             color: mapViewMode === 'projects' ? '#fff' : '#0f172a',
-                                            boxShadow: mapViewMode === 'projects' ? '0 8px 16px rgba(239,68,68,0.28)' : '0 6px 14px rgba(15,23,42,0.14)',
+                                            boxShadow: mapViewMode === 'projects' ? '0 8px 16px rgba(21,128,61,0.28)' : '0 6px 14px rgba(15,23,42,0.14)',
                                             backdropFilter: 'blur(10px)'
                                         }
                                         : { padding: '10px', border: '2px solid black', borderRadius: '10px', boxShadow: mapViewMode === 'projects' ? '3px 3px 0px black' : 'none' }}
@@ -1550,7 +1551,7 @@ const LandingPage = ({
                                 </button>
                             </div>
                             <svg
-                                viewBox="0 0 660.01999 724.20393"
+                                viewBox="0 0 423.49308 418.13519"
                                 className="map-svg"
                                 style={isMobileView ? { width: '100%', maxWidth: isTabletView ? 'min(90vw, 820px)' : (isMapInsightCollapsed ? 'min(99vw, 640px)' : 'min(96vw, 600px)'), marginTop: isMapInsightCollapsed ? 2 : 12, flex: '1 1 auto', minHeight: 0 } : { width: '100%', maxWidth: '500px' }}
                                 onMouseLeave={() => {
@@ -1558,65 +1559,47 @@ const LandingPage = ({
                                     setActiveDistrictHoverKey(null);
                                 }}
                             >
-                                <g transform="translate(0,-328.15821)">
+                                <g transform="translate(0,-634.22703)">
                                     {mapRegions.map((region) => (
                                         <path
                                             key={region.id}
+                                            id={region.id}
                                             d={region.d}
                                             fill={(() => {
-                                                const isHighlighted =
-                                                    selectedDistrictKey === region.districtKey
-                                                    || activeRegion === region.id
-                                                    || (activeDistrictHoverKey && region.districtKey === activeDistrictHoverKey);
-
-                                                if (region.districtKey === 'putrajaya' && mapViewMode !== 'projects') return '#3b82f6';
-                                                if (region.districtKey === 'kuala_lumpur' && mapViewMode !== 'projects') return '#22c55e';
-
                                                 if (mapViewMode === 'projects') {
                                                     const subCount = submissionCountsByDistrict[region.districtKey] || 0;
                                                     return getHeatmapColor(subCount);
                                                 }
 
-                                                if (!isHighlighted) return DEFAULT_MAP_FILL;
-                                                return 'var(--selangor-red)';
-                                            })()}
-                                            stroke="black"
-                                            strokeWidth="2"
-                                            className={(() => {
                                                 const isHighlighted =
                                                     selectedDistrictKey === region.districtKey
                                                     || activeRegion === region.id
                                                     || (activeDistrictHoverKey && region.districtKey === activeDistrictHoverKey);
-                                                if (!isHighlighted) return '';
-                                                if (mapViewMode === 'projects') {
-                                                    const subCount = submissionCountsByDistrict[region.districtKey] || 0;
-                                                    if (subCount >= 5) return 'map-region-pulse-fast';
-                                                    if (subCount >= 2) return 'map-region-pulse-med';
-                                                    return 'map-region-pulse';
-                                                }
-                                                return 'map-region-pulse';
+
+                                                if (isHighlighted) return '#facc15'; // yellow
+                                                return DEFAULT_MAP_FILL; // green
                                             })()}
-                                            style={{ cursor: 'pointer', transition: 'fill 90ms linear' }}
+                                            stroke="black"
+                                            strokeWidth={selectedDistrictKey === region.districtKey ? "3" : "1"}
+                                            className={`map-path ${(() => {
+                                                const isHighlighted =
+                                                    selectedDistrictKey === region.districtKey
+                                                    || activeRegion === region.id
+                                                    || (activeDistrictHoverKey && region.districtKey === activeDistrictHoverKey);
+
+                                                if (isHighlighted) return 'is-active';
+                                                return '';
+                                            })()}`}
+                                            style={{ cursor: 'pointer' }}
                                             onMouseEnter={() => {
                                                 setActiveRegion(region.id);
                                                 setActiveDistrictHoverKey(BUNDLED_HOVER_DISTRICTS.has(region.districtKey) ? region.districtKey : null);
                                             }}
-                                            onPointerEnter={() => {
-                                                setActiveRegion(region.id);
-                                                setActiveDistrictHoverKey(BUNDLED_HOVER_DISTRICTS.has(region.districtKey) ? region.districtKey : null);
-                                            }}
-                                            onPointerDown={() => {
-                                                setActiveRegion(region.id);
-                                                setActiveDistrictHoverKey(BUNDLED_HOVER_DISTRICTS.has(region.districtKey) ? region.districtKey : null);
-                                            }}
-                                            onTouchStart={() => {
-                                                setActiveRegion(region.id);
-                                                setActiveDistrictHoverKey(BUNDLED_HOVER_DISTRICTS.has(region.districtKey) ? region.districtKey : null);
+                                            onMouseLeave={() => {
+                                                setActiveRegion(null);
+                                                setActiveDistrictHoverKey(null);
                                             }}
                                             onClick={(event) => {
-                                                if (region.districtKey === 'kuala_lumpur' && isKualaLumpurLoading && kualaLumpurShowcase.length === 0) {
-                                                    setPendingKualaLumpurOpen(true);
-                                                }
                                                 if (isMobileView && isMapOnlyView) {
                                                     setMapPopupAnchor({ x: event.clientX, y: event.clientY });
                                                 }
@@ -1630,7 +1613,7 @@ const LandingPage = ({
                                         const pop = isHovered || isSelected;
                                         const activeVal = mapViewMode === 'builders' ? node.builderCount : node.submissionCount;
 
-                                        if (activeVal === 0 || node.districtKey === 'putrajaya') return null;
+                                        if (activeVal === 0) return null;
 
                                         return (
                                             <text
@@ -1721,10 +1704,8 @@ const LandingPage = ({
                                     ))}
                                     <div className="map-legend">
                                         <div className="map-legend-title">Legend</div>
-                                        <div className="map-legend-row"><span className="legend-dot legend-default" />Selangor district</div>
+                                        <div className="map-legend-row"><span className="legend-dot legend-default" />Kedah district</div>
                                         <div className="map-legend-row"><span className="legend-dot legend-hover" />Selected/Hovered district</div>
-                                        <div className="map-legend-row"><span className="legend-dot legend-kl" />Kuala Lumpur</div>
-                                        <div className="map-legend-row"><span className="legend-dot legend-putrajaya" />Putrajaya</div>
                                     </div>
                                 </div>
                             )}

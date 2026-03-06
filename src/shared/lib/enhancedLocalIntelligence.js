@@ -202,7 +202,7 @@ class ResponseGenerator {
             greeting: [
                 "SELAMAT MALAM & GREETINGS! Hai bro! (o^â–½^o) Ada apa yang boleh aku bantu hari ni?",
                 "SELAMAT MALAM & GREETINGS! Apa khabar? (b áµ”â–½áµ”)b Ada soalan atau nak sembang pasal project?",
-                "SELAMAT MALAM & GREETINGS! Helo! (â˜†â–½â˜†) Nak tanya pasal vibeselangor ke atau ada idea project baru?"
+                "SELAMAT MALAM & GREETINGS! Helo! (â˜†â–½â˜†) Nak tanya pasal vibekedah ke atau ada idea project baru?"
             ],
 
             // Help responses
@@ -300,19 +300,19 @@ export class EnhancedLocalIntelligence {
         this.LOCAL_KB = [
             {
                 keywords: ['join', 'daftar', 'sign up', 'register', 'how to join', 'cara join', 'masuk', 'nak join', 'macam mana nak'],
-                answer: `rileks bro, nak join vibeselangor ni senang je. kau just klik butang "become a builder" kat header atau sidebar tu, pastu isi sikit details (o^â–½^o).\n\nnanti verify email jap then dah boleh start sprint 7 hari. benda ni free gila, necb - now everyone can build.`,
+                answer: `rileks bro, nak join vibekedah ni senang je. kau just klik butang "become a builder" kat header atau sidebar tu, pastu isi sikit details (o^â–½^o).\n\nnanti verify email jap then dah boleh start sprint 7 hari. benda ni free gila, necb - now everyone can build.`,
                 followUp: `lepas join nanti kau dapat access builder dashboard. boleh track progress, submit log, pastu join live session kat discord krackeddevs (b áµ”â–½áµ”)b.\n\nsesi live day 1 nanti kita start buat prototype terus.`,
                 relatedTopics: ['apa itu 7-day sprint', 'tools apa yang perlu', 'betul ke percuma']
             },
             {
                 keywords: ['necb', 'now everyone can build', 'philosophy', 'vision', 'mission', 'falsafah', 'visi'],
                 answer: `necb tu faham dia "now everyone can build". dulu orang ingat kena power coding baru boleh buat app, tapi sekarang ai tools macam antigravity dah ada, so semua orang boleh jadi builder (âŒâ– _â– ).\n\nyang penting ada idea dengan semangat. tech tu biar ai handle.`,
-                followUp: `basically kau tak payah code from scratch. cari problem yang kau nak solve, pastu guna ai untuk execute. visi aku nak tengok builder kat setiap daerah selangor solve local problems guna tech (âœ¿â— â€¿â— ).`,
+                followUp: `basically kau tak payah code from scratch. cari problem yang kau nak solve, pastu guna ai untuk execute. visi aku nak tengok builder kat setiap daerah kedah solve local problems guna tech (âœ¿â— â€¿â— ).`,
                 relatedTopics: ['macam mana nak join', 'tools apa yang perlu', 'cerita pasal sprint']
             },
             {
                 keywords: ['sprint', 'day 1', 'day 2', 'day 3', 'day 4', 'day 5', 'day 6', 'day 7', '7 day', 'seven day', 'program', 'schedule', '7 hari', 'jadual'],
-                answer: `7-day sprint vibeselangor ni program seminggu aje ( Ë™ê’³â€‹Ë™ ).\n\nday 1 concept, day 2 user profile, day 3 value prop, day 4 feature blueprint, day 5 ui vibe, day 6 polish, day 7 showcase live.\n\nsetiap hari kau build sikit-sikit. by day 7 dah ada projek real.`,
+                answer: `7-day sprint vibekedah ni program seminggu aje ( Ë™ê’³â€‹Ë™ ).\n\nday 1 concept, day 2 user profile, day 3 value prop, day 4 feature blueprint, day 5 ui vibe, day 6 polish, day 7 showcase live.\n\nsetiap hari kau build sikit-sikit. by day 7 dah ada projek real.`,
                 followUp: `day 1 dengan day 7 tu kita buat sesi live kat discord. hari lain kau buat sendiri je ikut guide dalam dashboard. antigravity dengan chatgpt ada tolong (ï¾‰^ãƒ®^)ï¾‰*:ãƒ»ï¾Ÿâœ§.`,
                 relatedTopics: ['tools apa yang perlu', 'macam mana nak join discord', 'apa itu showcase']
             },
@@ -324,8 +324,8 @@ export class EnhancedLocalIntelligence {
             },
             {
                 keywords: ['krackeddevs', 'kracked', 'community', 'discord', 'ambassador', 'komuniti'],
-                answer: `krackeddevs tu komuniti builder malaysia yang paling padu sekarang. founder dia aiman. dorang ni movement besar untuk ai builders.\n\naku pun tengah apply nak jadi ambassador selangor. vibeselangor ni inisiatif aku sendiri nak support movement dorang ni kat selangor.`,
-                followUp: `kalau nak join komuniti dorang, pusing krackeddevs.com. memang style.\n\nsemangat dorang tu yang aku nak bawak ke selangor.`,
+                answer: `krackeddevs tu komuniti builder malaysia yang paling padu sekarang. founder dia aiman. dorang ni movement besar untuk ai builders.\n\naku pun tengah apply nak jadi ambassador kedah. vibekedah ni inisiatif aku sendiri nak support movement dorang ni kat kedah.`,
+                followUp: `kalau nak join komuniti dorang, pusing krackeddevs.com. memang style.\n\nsemangat dorang tu yang aku nak bawak ke kedah.`,
                 relatedTopics: ['macam mana nak join discord', 'siapa ijam', 'apa itu sprint']
             },
             {
@@ -341,14 +341,14 @@ export class EnhancedLocalIntelligence {
                 relatedTopics: ['macam mana nak earn lebih vibes', 'apa itu leaderboard', 'macam mana nak level up']
             },
             {
-                keywords: ['selangor', 'district', 'daerah', 'kawasan', 'map', 'peta', 'shah alam', 'klang', 'petaling'],
-                answer: `vibeselangor cover seluruh selangor. shah alam, klang, pj, gombak... semua ada.\n\ncer tengok map kat homepage tu, boleh nampak builder dengan projek ikut daerah masing-masing. kl pun ada.`,
+                keywords: ['kedah', 'district', 'daerah', 'kawasan', 'map', 'peta', 'alor setar', 'sungai petani', 'petaling'],
+                answer: `vibekedah cover seluruh kedah. alor setar, sungai petani, kulim, langkawi... semua ada.\n\ncer tengok map kat homepage tu, boleh nampak builder dengan projek ikut daerah masing-masing. kl pun ada.`,
                 followUp: `peta tu interactive. kau klik daerah tu, nampak la siapa builder kat situ dengan apa projek dorang. target aku nak setiap daerah ada wakil. kau area mana?`,
                 relatedTopics: ['macam mana nak join', 'apa itu showcase', 'macam mana nak submit projek']
             },
             {
                 keywords: ['pwa', 'install', 'app', 'download', 'pasang', 'phone', 'mobile', 'homescreen', 'home screen', 'telefon'],
-                answer: `vibeselangor ni boleh install macam app kat phone. kalau guna chrome android, tekan 3 dot pastu pilih "add to home screen".\n\nkalau iphone safari, tekan button share pastu "add to home screen".`,
+                answer: `vibekedah ni boleh install macam app kat phone. kalau guna chrome android, tekan 3 dot pastu pilih "add to home screen".\n\nkalau iphone safari, tekan button share pastu "add to home screen".`,
                 followUp: `kelebihan dia loading laju sebab dia cached. boleh guna offline certain features. icon pun keluar kat home screen macam app betul.`,
                 relatedTopics: ['boleh guna offline', 'features mana yang perlu internet', 'macam mana nak update app']
             },
@@ -372,13 +372,13 @@ export class EnhancedLocalIntelligence {
             },
             {
                 keywords: ['free', 'cost', 'bayar', 'harga', 'price', 'paid', 'percuma', 'kos'],
-                answer: `vibeselangor ni free je bro. takde bayar-bayar pun. tools yang kita guna pun free plan punya.\n\nsupabase, vercel... semua ada free plan yang power gila. tak payah keluar modal pun boleh ship app.`,
+                answer: `vibekedah ni free je bro. takde bayar-bayar pun. tools yang kita guna pun free plan punya.\n\nsupabase, vercel... semua ada free plan yang power gila. tak payah keluar modal pun boleh ship app.`,
                 followUp: `free tier supabase dengan vercel tu dah cukup sangat untuk projek sprint. kalau app kau meletup nanti baru la fikir bayar.`,
                 relatedTopics: ['tools apa yang perlu', 'macam mana nak deploy', 'macam mana nak join']
             },
             {
                 keywords: ['ijam', 'zarulijam', 'founder', 'who', 'siapa', 'creator', 'pengasas'],
-                answer: `aku ijam, founder vibeselangor. aku buat ni sebab nak ajar orang memancing, bukan setakat bagi ikan.\n\naku pun tengah pulun nak jadi krackeddevs selangor ambassador. pape roger je kat threads @_zarulijam.`,
+                answer: `aku ijam, founder vibekedah. aku buat ni sebab nak ajar orang memancing, bukan setakat bagi ikan.\n\naku pun tengah pulun nak jadi krackeddevs kedah ambassador. pape roger je kat threads @_zarulijam.`,
                 followUp: `aku percaya sesiapa pun boleh buat app kalau tools betul. tak kisah la background apa pun. kalau ada feedback, bagitau je aku.`,
                 relatedTopics: ['apa itu necb', 'apa itu krackeddevs', 'macam mana nak contact ijam']
             },
@@ -438,7 +438,7 @@ export class EnhancedLocalIntelligence {
             {
                 keywords: ['vercel', 'deploy', 'deployment', 'hosting', 'launch', 'live', 'production', 'url'],
                 answer: `vercel ambil code dari github dan letak kat server awam (à¸‡ â€¢Ì€_â€¢Ì)à¸‡.\n\ndalam local, kau je nampak website tu. vercel buat semua orang boleh access.`,
-                followUp: `create akaun vercel guna github. import repo yang kau push tadi. settings default tekan deploy.\n\nbila siap, copy url \`.vercel.app\`. paste dalam terminal vibeselangor ni untuk dapat trophy!`,
+                followUp: `create akaun vercel guna github. import repo yang kau push tadi. settings default tekan deploy.\n\nbila siap, copy url \`.vercel.app\`. paste dalam terminal vibekedah ni untuk dapat trophy!`,
                 relatedTopics: ['github setup', 'analytics', 'custom domain'],
                 linkUrl: 'https://vercel.com'
             },
@@ -651,7 +651,7 @@ export class EnhancedLocalIntelligence {
         // Handle very short or random inputs
         if (msgLength < 3 || this.isRandomInput(userMessage)) {
             return this.responseGenerator.generateResponse(
-                `eh sikit blur ni (ãƒ»_ãƒ»;) kau ni nak tanya pasal apa sebenarnya?\n\nni ada beberapa benda yang aku boleh bantu:\n\nðŸ’¡ **Pertanyaan Popular:**\nâ€¢ "macam mana nak join vibeselangor?"\nâ€¢ "apa itu 7-day sprint?"\nâ€¢ "nak buat app free macam mana?"\n\natau just type "help" kalau kau pening sangat (âœ¿â— â€¿â— )`,
+                `eh sikit blur ni (ãƒ»_ãƒ»;) kau ni nak tanya pasal apa sebenarnya?\n\nni ada beberapa benda yang aku boleh bantu:\n\nðŸ’¡ **Pertanyaan Popular:**\nâ€¢ "macam mana nak join vibekedah?"\nâ€¢ "apa itu 7-day sprint?"\nâ€¢ "nak buat app free macam mana?"\n\natau just type "help" kalau kau pening sangat (âœ¿â— â€¿â— )`,
                 context, 'neutral', 'informational'
             );
         }

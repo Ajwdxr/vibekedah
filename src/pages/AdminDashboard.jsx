@@ -745,7 +745,7 @@ export default function AdminDashboard({
     };
 
     const buildExportBaseName = (district, builderName, appName) => {
-        const safeDistrict = sanitizeFileToken(district, 'Selangor');
+        const safeDistrict = sanitizeFileToken(district, 'Kedah');
         const safeBuilder = sanitizeFileToken(builderName, 'Builder');
         const safeApp = sanitizeFileToken(appName, 'App');
         return `${safeDistrict}.${safeBuilder}.${safeApp}`;
@@ -796,12 +796,12 @@ export default function AdminDashboard({
                     .filter((s) => s.user_id === p.id)
                     .sort((a, b) => new Date(b.created_at) - new Date(a.created_at))[0];
                 return buildExportBaseName(
-                    p?.district || 'Selangor',
+                    p?.district || 'Kedah',
                     p?.full_name || 'Builder',
                     latest?.project_name || p?.idea_title || 'App'
                 );
             })()
-            : buildExportBaseName('Selangor', 'Cohort', 'Builder_Report');
+            : buildExportBaseName('Kedah', 'Cohort', 'Builder_Report');
         downloadCSV([headers, ...rows], `${exportBase}.csv`);
     };
 
@@ -858,7 +858,7 @@ export default function AdminDashboard({
             const stageIndex = logs.length > 0 ? Math.min(logs.length, SPRINT_MODULE_STEPS.length) : 0;
             const stageLabel = stageIndex === 0 ? 'Kickoff' : `Day ${stageIndex}`;
             const builderExportName = buildExportBaseName(
-                selectedBuilder?.district || 'Selangor',
+                selectedBuilder?.district || 'Kedah',
                 selectedBuilder?.full_name || 'Builder',
                 latest?.project_name || selectedBuilder?.idea_title || 'App'
             );
@@ -872,7 +872,7 @@ export default function AdminDashboard({
                         @media print { * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; } .preview-controls { display: none !important; } }
                         .preview-controls { position: sticky; top: 0; z-index: 50; display: flex; justify-content: space-between; align-items: center; gap: 8px; background: rgba(15,23,42,0.92); color: #fff; border-radius: 10px; padding: 8px 10px; margin-bottom: 10px; }
                         .preview-btn { border: 1px solid rgba(255,255,255,0.32); background: #ef4444; color: #fff; border-radius: 8px; padding: 5px 9px; font-size: 10px; font-weight: 700; cursor: pointer; }
-                        .hero { border: 3px solid #000; border-radius: 18px; box-shadow: 8px 8px 0 #000; background: linear-gradient(145deg, #CE1126 0%, #E11D48 50%, #F7C948 100%); color: #fff; padding: 16px; }
+                        .hero { border: 3px solid #000; border-radius: 18px; box-shadow: 8px 8px 0 #000; background: linear-gradient(145deg, #D7111B 0%, #E11D48 50%, #F7C948 100%); color: #fff; padding: 16px; }
                         .hero-brand { display: flex; align-items: center; gap: 10px; }
                         .brand-logo { width: 34px; height: 34px; border-radius: 8px; border: 2px solid #000; background: #fff; object-fit: cover; }
                         .hero-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
@@ -910,11 +910,11 @@ export default function AdminDashboard({
                         <div class="hero-top">
                             <div class="hero-brand">
                                 <div>
-                                <h1 class="hero-title">VIBESELANGOR AMBASSADOR REPORT</h1>
+                                <h1 class="hero-title">VIBEKEDAH AMBASSADOR REPORT</h1>
                                 <div class="hero-sub">${escapeHtml(selectedBuilder.full_name || 'Builder')} - Builder Spotlight</div>
                                 </div>
                             </div>
-                            <div class="rank-pill">Selangor Rank #${selectedRank || '-'}</div>
+                            <div class="rank-pill">Kedah Rank #${selectedRank || '-'}</div>
                         </div>
                         <div class="meta-grid">
                             <div class="meta-card"><div class="meta-label">District</div><div class="meta-value">${escapeHtml(selectedBuilder.district || '-')}</div></div>
@@ -948,7 +948,7 @@ export default function AdminDashboard({
                     </section>
                     <div class="builder-footer">
                         <div>Contact: +60183104961</div>
-                        <div>VIBESELANGOR AMBASSADOR REPORT</div>
+                        <div>VIBEKEDAH AMBASSADOR REPORT</div>
                     </div>
                 </body>
                 </html>
@@ -1047,7 +1047,7 @@ export default function AdminDashboard({
             `;
         }).join('') : '';
 
-        const cohortExportName = buildExportBaseName('Selangor', 'Cohort', 'Builder_Report');
+        const cohortExportName = buildExportBaseName('Kedah', 'Cohort', 'Builder_Report');
         const html = `
             <html>
             <head>
@@ -1074,7 +1074,7 @@ export default function AdminDashboard({
                     .chip-span-3 { grid-column: span 3; }
                     .chip-span-2 { grid-column: span 2; }
                     .color-strip { height: 10px; display: grid; grid-template-columns: 5fr 2fr 1fr 2fr; border-top: 3px solid #000; }
-                    .strip-red { background: #CE1126; }
+                    .strip-red { background: #D7111B; }
                     .strip-yellow { background: #F7C948; }
                     .strip-white { background: #fff; }
                     .strip-red-dark { background: #991b1b; }
@@ -1106,8 +1106,8 @@ export default function AdminDashboard({
                     <div class="header-main">
                         <div class="brand-row">
                             <div>
-                                <h1 class="brand-title">VIBESELANGOR AMBASSADOR REPORT</h1>
-                                <div class="brand-sub">Built by _zarulijam â€¢ Support KrackedDevs Selangor Ambassador â€¢ Contact: +60183104961</div>
+                                <h1 class="brand-title">VIBEKEDAH AMBASSADOR REPORT</h1>
+                                <div class="brand-sub">Built by _zarulijam â€¢ Support KrackedDevs Kedah Ambassador â€¢ Contact: +60183104961</div>
                             </div>
                         </div>
                         <div class="meta-chip-wrap">
@@ -1201,7 +1201,7 @@ export default function AdminDashboard({
                     </tbody>
                 </table>
                 <div class="footer-last">
-                    <div>Â© 2026 VIBESELANGOR â€¢ Ambassador Ops Report</div>
+                    <div>Â© 2026 VIBEKEDAH â€¢ Ambassador Ops Report</div>
                     <div class="footer-center">NO CODE. JUST VIBES.</div>
                     <div>Contact: +60183104961</div>
                 </div>
@@ -1806,10 +1806,10 @@ export default function AdminDashboard({
 
             {/* Tabs */}
             <div style={{ display: 'flex', gap: '20px', marginBottom: '24px', borderBottom: '2px solid #eee' }}>
-                <button onClick={() => setAdminTab('overview')} style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: adminTab === 'overview' ? '4px solid var(--selangor-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: adminTab === 'overview' ? 'black' : '#888', transition: 'all 0.2s' }}>OVERVIEW</button>
-                <button onClick={() => setAdminTab('attendance')} style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: adminTab === 'attendance' ? '4px solid var(--selangor-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: adminTab === 'attendance' ? 'black' : '#888', transition: 'all 0.2s' }}>ATTENDANCE</button>
-                <button onClick={() => setAdminTab('hall-of-fame')} style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: adminTab === 'hall-of-fame' ? '4px solid var(--selangor-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: adminTab === 'hall-of-fame' ? 'black' : '#888', transition: 'all 0.2s' }}>HALL OF FAME</button>
-                <button onClick={() => setAdminTab('reports')} style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: adminTab === 'reports' ? '4px solid var(--selangor-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: adminTab === 'reports' ? 'black' : '#888', transition: 'all 0.2s' }}>REPORTS</button>
+                <button onClick={() => setAdminTab('overview')} style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: adminTab === 'overview' ? '4px solid var(--kedah-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: adminTab === 'overview' ? 'black' : '#888', transition: 'all 0.2s' }}>OVERVIEW</button>
+                <button onClick={() => setAdminTab('attendance')} style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: adminTab === 'attendance' ? '4px solid var(--kedah-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: adminTab === 'attendance' ? 'black' : '#888', transition: 'all 0.2s' }}>ATTENDANCE</button>
+                <button onClick={() => setAdminTab('hall-of-fame')} style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: adminTab === 'hall-of-fame' ? '4px solid var(--kedah-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: adminTab === 'hall-of-fame' ? 'black' : '#888', transition: 'all 0.2s' }}>HALL OF FAME</button>
+                <button onClick={() => setAdminTab('reports')} style={{ padding: '12px 12px', border: 'none', background: 'none', borderBottom: adminTab === 'reports' ? '4px solid var(--kedah-red)' : '4px solid transparent', fontWeight: '900', fontSize: '13px', cursor: 'pointer', color: adminTab === 'reports' ? 'black' : '#888', transition: 'all 0.2s' }}>REPORTS</button>
             </div>
 
             {adminTab === 'reports' && <div style={{ display: 'flex', gap: 8, alignItems: 'center', marginBottom: 16, flexWrap: 'wrap' }}>
@@ -1838,7 +1838,7 @@ export default function AdminDashboard({
                             border: '1px solid black',
                             fontSize: '11px',
                             fontWeight: 800,
-                            background: reportType === 'cohort' ? '#CE1126' : '#fff',
+                            background: reportType === 'cohort' ? '#D7111B' : '#fff',
                             color: reportType === 'cohort' ? '#fff' : '#111'
                         }}
                     >
@@ -1853,7 +1853,7 @@ export default function AdminDashboard({
                             border: '1px solid black',
                             fontSize: '11px',
                             fontWeight: 800,
-                            background: reportType === 'builder' ? '#CE1126' : '#fff',
+                            background: reportType === 'builder' ? '#D7111B' : '#fff',
                             color: reportType === 'builder' ? '#fff' : '#111'
                         }}
                     >
@@ -1875,7 +1875,7 @@ export default function AdminDashboard({
                 <div className="grid-12">
                     <div style={{ gridColumn: 'span 12', marginBottom: '16px' }}>
                         <div className="neo-card" style={{ border: '3px solid black', boxShadow: '4px 4px 0px black', padding: '12px 16px' }}>
-                            <h3 style={{ fontSize: '16px', marginBottom: '12px' }}>Selangor Builders Nama</h3>
+                            <h3 style={{ fontSize: '16px', marginBottom: '12px' }}>Kedah Builders Nama</h3>
                             {rankedBuilders.length === 0 ? (
                                 <p style={{ opacity: 0.6, fontSize: '13px' }}>No builder activity yet.</p>
                             ) : (
@@ -1949,7 +1949,7 @@ export default function AdminDashboard({
                                                             fontSize: '9px',
                                                             borderRadius: '6px',
                                                             border: '1.5px solid black',
-                                                            background: c.status === 'Active' ? '#CE1126' : '#fff',
+                                                            background: c.status === 'Active' ? '#D7111B' : '#fff',
                                                             color: c.status === 'Active' ? 'white' : 'black',
                                                             fontWeight: '900',
                                                             cursor: 'pointer'
@@ -2015,7 +2015,7 @@ export default function AdminDashboard({
                                                         </div>
                                                     </td>
                                                     <td style={{ padding: '12px' }}>
-                                                        <div style={{ fontSize: '12px', fontWeight: '950', color: 'var(--selangor-red)', textTransform: 'uppercase' }}>
+                                                        <div style={{ fontSize: '12px', fontWeight: '950', color: 'var(--kedah-red)', textTransform: 'uppercase' }}>
                                                             {stepIndex === 0 ? 'Waitlist' : SPRINT_MODULE_STEPS[stepIndex - 1]?.split(':')[1]?.trim() || 'Pending'}
                                                         </div>
                                                         <div style={{ fontSize: '10px', opacity: 0.6, fontWeight: '700' }}>DAY {stepIndex} / 7</div>
@@ -2108,8 +2108,8 @@ export default function AdminDashboard({
                                 {isProfilesLoading ? (
                                     <p>Loading profiles...</p>
                                 ) : profilesError ? (
-                                    <div style={{ padding: '16px', border: '3px solid var(--selangor-red)', borderRadius: '12px', background: '#fff5f5' }}>
-                                        <h4 style={{ color: 'var(--selangor-red)', marginBottom: '8px' }}>Debug: Fetch Error</h4>
+                                    <div style={{ padding: '16px', border: '3px solid var(--kedah-red)', borderRadius: '12px', background: '#fff5f5' }}>
+                                        <h4 style={{ color: 'var(--kedah-red)', marginBottom: '8px' }}>Debug: Fetch Error</h4>
                                         <p style={{ fontSize: '13px', fontWeight: 700 }}>{profilesError}</p>
                                     </div>
                                 ) : Object.keys(profilesByIdea).length === 0 ? (
@@ -2143,7 +2143,7 @@ export default function AdminDashboard({
                                                                 <p style={{ fontSize: '12px', opacity: 0.6 }}>{p.district || 'No District'}</p>
                                                             </div>
                                                             <div style={{ display: 'flex', gap: '6px' }}>
-                                                                <span className="pill" style={{ background: latestStatus === 'No Submission' ? '#eee' : 'var(--selangor-red)', color: latestStatus === 'No Submission' ? 'black' : 'white', border: 'none' }}>
+                                                                <span className="pill" style={{ background: latestStatus === 'No Submission' ? '#eee' : 'var(--kedah-red)', color: latestStatus === 'No Submission' ? 'black' : 'white', border: 'none' }}>
                                                                     {stepIndex > 0 ? (SPRINT_MODULE_STEPS[stepIndex - 1]?.split(':')[1]?.trim() || 'Ready to Start') : 'Ready to Start'}
                                                                 </span>
                                                                 <span className="pill pill-teal">{p.role}</span>
@@ -2501,7 +2501,7 @@ export default function AdminDashboard({
                                                 {latestUrl === '-' ? (
                                                     <span style={{ opacity: 0.6 }}>-</span>
                                                 ) : (
-                                                    <a href={latestUrl} target="_blank" rel="noreferrer" style={{ color: '#CE1126', textDecoration: 'none', fontWeight: 700 }}>
+                                                    <a href={latestUrl} target="_blank" rel="noreferrer" style={{ color: '#D7111B', textDecoration: 'none', fontWeight: 700 }}>
                                                         {truncateText(latestUrl, 68)}
                                                     </a>
                                                 )}
@@ -2743,12 +2743,12 @@ export default function AdminDashboard({
                                 alt="Certificate preview"
                                 src={`data:image/svg+xml;charset=utf-8,${encodeURIComponent(svcGenerateCertificateSvg({
                                     builderName: certificatePreview.profile.full_name || 'Builder',
-                                    district: certificatePreview.profile.district || 'Selangor',
+                                    district: certificatePreview.profile.district || 'Kedah',
                                     programTitle: certificatePreview.programClass.title,
                                     appName: certificatePreview.latestSubmission?.project_name || certificatePreview.profile.idea_title || 'Builder Project',
                                     issuedAt: new Date().toISOString(),
                                     websiteImageHref: getCertificatePreviewImageUrl(certificatePreview.latestSubmission),
-                                    themeVariant: 'selangor-neo-classic'
+                                    themeVariant: 'kedah-neo-classic'
                                 }))}`}
                                 style={{ width: '100%', borderRadius: 10, border: '1px solid #cbd5e1', background: '#fff' }}
                             />

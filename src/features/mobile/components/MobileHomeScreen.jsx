@@ -213,7 +213,7 @@ export default function MobileHomeScreen({
     }, [terminalView, activeClass?.id]);
 
     const islandMessages = [
-        'VibeSelangor Online',
+        'VibeKedah Online',
         `${buildersCount} Builders Active`,
         `${weatherData?.temp ?? '--'}C | ${weatherData?.condition ?? 'Weather'}`
     ];

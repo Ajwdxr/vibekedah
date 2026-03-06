@@ -83,7 +83,7 @@ const EnhancedChatInterface = ({
 
     // Get latest topic from conversation
     const getLatestTopic = () => {
-        const topics = ['join', 'necb', 'sprint', 'onboarding', 'krackeddevs', 'antigravity', 'studio', 'selangor', 'pwa', 'showcase', 'leaderboard', 'forum', 'free', 'ijam', 'offline'];
+        const topics = ['join', 'necb', 'sprint', 'onboarding', 'krackeddevs', 'antigravity', 'studio', 'kedah', 'pwa', 'showcase', 'leaderboard', 'forum', 'free', 'ijam', 'offline'];
 
         for (let i = messages.length - 1; i >= 0; i--) {
             const message = messages[i];

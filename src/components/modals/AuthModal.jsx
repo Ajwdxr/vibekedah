@@ -136,7 +136,7 @@ export default function AuthModal({
                             />
                         </>
                     )}
-                    {authError && <p style={{ color: 'var(--selangor-red)', fontSize: '12px', fontWeight: 700 }}>{authError}</p>}
+                    {authError && <p style={{ color: 'var(--kedah-red)', fontSize: '12px', fontWeight: 700 }}>{authError}</p>}
                     <button className="btn btn-red" type="submit" disabled={isAuthLoading}>
                         {isAuthLoading ? 'Please wait...' : (authMode === 'signup' ? 'Create Account' : 'Sign In')}
                     </button>

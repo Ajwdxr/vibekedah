@@ -404,7 +404,7 @@ const App = () => {
 
         try {
             // Secure Demo Login Bypass
-            if (authEmail === 'builder@demo.vibeselangor.com' && authPassword === 'VibeSelangor2026!Demo') {
+            if (authEmail === 'builder@demo.vibekedah.com' && authPassword === 'VibeKedah2026!Demo') {
                 const demoUser = {
                     id: 'demo-builder-id',
                     name: 'Demo Builder',
@@ -412,7 +412,7 @@ const App = () => {
                     type: (window.location.hostname === 'localhost' && devRoleOverride) ? devRoleOverride : 'builder',
                     role: 'builder',
                     district: 'Petaling',
-                    idea_title: 'Eco-Smart Selangor',
+                    idea_title: 'Eco-Smart Kedah',
                     problem_statement: 'Reducing carbon footprint melalui intelligent traffic management systems in urban areas.'
                 };
                 setCurrentUser(demoUser);
@@ -495,7 +495,7 @@ const App = () => {
             return;
         }
         const week = Number(newClass.weekOfMonth) || 1;
-        const title = (newClass.title || '').trim() || `VibeSelangor Program (Week ${week})`;
+        const title = (newClass.title || '').trim() || `VibeKedah Program (Week ${week})`;
         const timeString = `${programWindow.startDate.toLocaleDateString()} to ${programWindow.endDate.toLocaleDateString()} (Sunday-Sunday)`;
 
         try {
@@ -890,7 +890,7 @@ const App = () => {
 
     return (
         <ToastProvider>
-            <div className={`vibe-selangor mode-${deviceMode} theme-${themeFamily}`} data-device-mode={deviceMode} data-theme-family={themeFamily}>
+            <div className={`vibe-kedah mode-${deviceMode} theme-${themeFamily}`} data-device-mode={deviceMode} data-theme-family={themeFamily}>
                 {isMobileView && <div className="app-wallpaper" />}
                 <MobileNavSidebar
                     isOpen={isSidebarOpen}
@@ -1017,7 +1017,7 @@ const App = () => {
                                     <div style={{
                                         width: isMobileView ? '32px' : '36px',
                                         height: isMobileView ? '32px' : '36px',
-                                        background: holidayConfig?.color || 'var(--selangor-red)',
+                                        background: holidayConfig?.color || 'var(--kedah-red)',
                                         borderRadius: '8px',
                                         border: '2px solid black',
                                         display: 'flex',
@@ -1037,12 +1037,12 @@ const App = () => {
                                             letterSpacing: '-0.03em',
                                             marginTop: '2px'
                                         }}>
-                                            VibeSelangor
+                                            VibeKedah
                                         </span>
                                         {holidayConfig && (
                                             <div style={{
                                                 fontSize: '9px',
-                                                color: holidayConfig.color || 'var(--selangor-red)',
+                                                color: holidayConfig.color || 'var(--kedah-red)',
                                                 fontWeight: '900',
                                                 textTransform: 'uppercase',
                                                 letterSpacing: '0.05em',
@@ -1074,7 +1074,7 @@ const App = () => {
                                                     className="header-link"
                                                     onClick={(e) => handleHeaderNavClick(e, link)}
                                                     style={{
-                                                        color: (publicPage === link.page) ? 'var(--selangor-red)' : 'black',
+                                                        color: (publicPage === link.page) ? 'var(--kedah-red)' : 'black',
                                                         textDecoration: 'none',
                                                         fontWeight: '800',
                                                         fontSize: '14px'

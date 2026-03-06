@@ -113,7 +113,7 @@ export default function LiveChat({ session, activeClass }) {
             {/* Header */}
             <div style={{
                 padding: '12px 16px',
-                background: 'var(--selangor-red)',
+                background: 'var(--kedah-red)',
                 color: 'white',
                 display: 'flex',
                 justifyContent: 'space-between',

@@ -8,7 +8,7 @@ const FIXED_HOLIDAYS = {
     '05-01': 'labour_day',
     '08-31': 'merdeka',
     '09-16': 'malaysia_day',
-    '12-11': 'selangor_sultan_birthday',
+    '06-20': 'kedah_sultan_birthday',
     '12-25': 'christmas',
 };
 
@@ -109,11 +109,11 @@ export function getHolidayThemeConfig(theme) {
                 botLabel: 'Happy Labour Day',
                 color: '#374151', // Gray
             };
-        case 'selangor_sultan_birthday':
+        case 'kedah_sultan_birthday':
             return {
                 headerLabel: 'Daulat Tuanku',
                 botLabel: 'Daulat Tuanku',
-                color: '#CE1126', // Selangor Red
+                color: '#D7111B', // Kedah Red
             };
         default:
             return null;

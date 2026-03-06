@@ -147,7 +147,7 @@ export const generateCertificateSvg = ({
     appName,
     issuedAt,
     websiteImageHref = '',
-    themeVariant = 'selangor-neo-classic'
+    themeVariant = 'kedah-neo-classic'
 }) => {
     const esc = (value) => String(value || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     const escAttr = (value) => String(value || '')
@@ -183,18 +183,18 @@ export const generateCertificateSvg = ({
   <rect x="0" y="0" width="1600" height="1131" fill="url(#grain)" />
   <rect x="48" y="48" width="1504" height="1035" rx="26" fill="#ffffff" stroke="#111827" stroke-width="8" />
   <g clip-path="url(#frameClip)">
-    <rect x="48" y="48" width="1504" height="46" fill="#CE1126" />
+    <rect x="48" y="48" width="1504" height="46" fill="#D7111B" />
     <rect x="540" y="48" width="270" height="46" fill="#F7C948" />
   </g>
   <rect x="88" y="132" width="1424" height="2" fill="#111827" opacity="0.2" />
-  <text x="800" y="300" text-anchor="middle" fill="#0f172a" font-size="66" font-weight="900" letter-spacing="2" font-family="Arial, sans-serif">VIBESELANGOR CERTIFICATE</text>
+  <text x="800" y="300" text-anchor="middle" fill="#0f172a" font-size="66" font-weight="900" letter-spacing="2" font-family="Arial, sans-serif">VIBEKEDAH CERTIFICATE</text>
   <text x="800" y="362" text-anchor="middle" fill="#334155" font-size="28" font-weight="700" font-family="Arial, sans-serif">This certifies that</text>
   <text x="800" y="456" text-anchor="middle" fill="#111827" font-size="74" font-weight="800" font-family="Arial, sans-serif">${esc(builderName)}</text>
   <text x="800" y="526" text-anchor="middle" fill="#334155" font-size="32" font-family="Arial, sans-serif">District: ${esc(district)} | App: ${esc(appName)}</text>
   <text x="800" y="590" text-anchor="middle" fill="#334155" font-size="32" font-family="Arial, sans-serif">Completed: ${esc(programTitle)}</text>
   <text x="800" y="652" text-anchor="middle" fill="#64748b" font-size="25" font-family="Arial, sans-serif">Issued on ${esc(issued)}</text>
   ${imageBlock}
-  <text x="800" y="1018" text-anchor="middle" fill="#7c2d12" font-size="24" font-weight="700" font-family="Arial, sans-serif">Issued by KrackedDevs Selangor Ambassador, Zarul Izham</text>
+  <text x="800" y="1018" text-anchor="middle" fill="#7c2d12" font-size="24" font-weight="700" font-family="Arial, sans-serif">Issued by KrackedDevs Kedah Ambassador, Zarul Izham</text>
 </svg>`.trim();
 };
 
@@ -244,7 +244,7 @@ const pngBlobToPdfBlob = async (pngBlob) => {
 };
 
 const CERT_RETRY_ATTEMPTS = 3;
-const CERT_QUEUE_KEY = 'vibeselangor_certificate_failed_queue';
+const CERT_QUEUE_KEY = 'vibekedah_certificate_failed_queue';
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -287,7 +287,7 @@ const uploadCertificateAssets = async ({
     latestSubmission,
     issuedAt,
     assetFormat = 'both',
-    themeVariant = 'selangor-neo-classic'
+    themeVariant = 'kedah-neo-classic'
 }) => {
     const cohort = programClass?.title || 'Cohort';
     const builderName = profile?.full_name || 'Builder';
@@ -317,7 +317,7 @@ const uploadCertificateAssets = async ({
 
     const svgMarkup = generateCertificateSvg({
         builderName,
-        district: profile?.district || 'Selangor',
+        district: profile?.district || 'Kedah',
         programTitle: cohort,
         appName,
         issuedAt,
@@ -350,7 +350,7 @@ export const issueProgramCertificates = async ({
     targetBuilderId = null,
     assetFormat = 'both',
     selectedBuilderIds = null,
-    themeVariant = 'selangor-neo-classic'
+    themeVariant = 'kedah-neo-classic'
 }) => {
     const builderOnlyProfiles = (profiles || []).filter((p) => !['owner', 'admin'].includes((p?.role || '').toLowerCase()));
     const latestSubmissionByBuilder = new Map();

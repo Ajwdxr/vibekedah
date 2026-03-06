@@ -294,7 +294,7 @@ export default function MobileAssistiveTouch({ onNavigate }) {
                 }}
                 aria-label="AssistiveTouch"
             >
-                <img src="/icons/vs-box.svg" alt="VibeSelangor" style={{ width: logoSize, height: logoSize, borderRadius: 10 }} />
+                <img src="/icons/vs-box.svg" alt="VibeKedah" style={{ width: logoSize, height: logoSize, borderRadius: 10 }} />
             </button>
         </>
     );

@@ -1,11 +1,11 @@
 {
-    "name": "VibeSelangor Builder Sprint",
-    "short_name": "VibeSelangor",
-    "description": "7-Day Builder Sprint for Selangor - Now Everyone Can Build",
+    "name": "VibeKedah Builder Sprint",
+    "short_name": "VibeKedah",
+    "description": "7-Day Builder Sprint for Kedah - Now Everyone Can Build",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#ffffff",
-    "theme_color": "#CE1126",
+    "theme_color": "#15803D",
     "orientation": "portrait-primary",
     "scope": "/",
     "icons": [
